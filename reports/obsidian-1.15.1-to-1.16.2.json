@@ -1,0 +1,5797 @@
+{
+ "schemaVersion": 1,
+ "tool": {
+  "name": "shadow-log",
+  "version": "0.1.0"
+ },
+ "generatedAt": "2026-12-22T23:00:18.485Z",
+ "app": {
+  "id": "obsidian",
+  "name": "Obsidian"
+ },
+ "inputs": {
+  "old": {
+   "spec": "obsidian@1.15.1",
+   "app": "obsidian",
+   "version": "1.15.1",
+   "source": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.15.1/obsidian-1.15.1.asar.gz",
+   "date": "2026-11-12",
+   "files": 368
+  },
+  "new": {
+   "spec": "obsidian@1.16.2",
+   "app": "obsidian",
+   "version": "1.16.2",
+   "source": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.16.2/obsidian-1.16.2.asar.gz",
+   "date": "2026-12-22",
+   "files": 366
+  }
+ },
+ "summary": {
+  "counts": {
+   "telemetry": {
+    "added": 0,
+    "removed": 0,
+    "changed": 0
+   },
+   "apiPaths": {
+    "added": 0,
+    "removed": 0,
+    "changed": 0
+   },
+   "domains": {
+    "added": 0,
+    "removed": 2,
+    "changed": 0
+   },
+   "ipc": {
+    "added": 1,
+    "removed": 0,
+    "changed": 0
+   },
+   "flags": {
+    "added": 0,
+    "removed": 0,
+    "changed": 0
+   },
+   "configKeys": {
+    "added": 4,
+    "removed": 1,
+    "changed": 0
+   },
+   "commands": {
+    "added": 17,
+    "removed": 0,
+    "changed": 0
+   },
+   "i18n": {
+    "added": 193,
+    "removed": 35,
+    "changed": 22
+   },
+   "deps": {
+    "added": 0,
+    "removed": 0,
+    "changed": 0
+   },
+   "urls": {
+    "added": 3,
+    "removed": 5,
+    "changed": 0
+   },
+   "files": {
+    "added": 0,
+    "removed": 2,
+    "changed": 65
+   }
+  }
+ },
+ "findings": [
+  {
+   "category": "commands",
+   "change": "added",
+   "value": "find:mode",
+   "evidence": [
+    {
+     "file": "app.js",
+     "line": 97243,
+     "snippet": "id: \"find:mode\","
+    }
+   ],
+   "score": 35
+  },
+  {
+   "category": "commands",
+   "change": "added",
+   "value": "find:next",
+   "evidence": [
+    {
+     "file": "app.js",
+     "line": 97252,
+     "snippet": "id: \"find:next\","
+    },
+    {
+     "file": "app.js",
+     "line": 90630,
+     "snippet": "id: \"find:next\","
+    }
+   ],
+   "score": 35
+  },
+  {
+   "category": "commands",
+   "change": "added",
+   "value": "find:previous",
+   "evidence": [
+    {
+     "file": "app.js",
+     "line": 97248,
+     "snippet": "id: \"find:previous\","
+    },
+    {
+     "file": "app.js",
+     "line": 90626,
+     "snippet": "id: \"find:previous\","
+    }
+   ],
+   "score": 35
+  },
+  {
+   "category": "commands",
+   "change": "added",
+   "value": "find:replace",
+   "evidence": [
+    {
+     "file": "app.js",
+     "line": 97256,
+     "snippet": "id: \"find:replace\","
+    }
+   ],
+   "score": 35
+  },
+  {
+   "category": "commands",
+   "change": "added",
+   "value": "find:replace-all",
+   "evidence": [
+    {
+     "file": "app.js",
+     "line": 97261,
+     "snippet": "id: \"find:replace-all\","
+    }
+   ],
+   "score": 35
+  },
+  {
+   "category": "commands",
+   "change": "added",
+   "value": "hotkeys:filter",
+   "evidence": [
+    {
+     "file": "app.js",
+     "line": 122207,
+     "snippet": "id: \"hotkeys:filter\","
+    }
+   ],
+   "score": 35
+  },
+  {
+   "category": "commands",
+   "change": "added",
+   "value": "hotkeys:hotkey",
+   "evidence": [
+    {
+     "file": "app.js",
+     "line": 122203,
+     "snippet": "id: \"hotkeys:hotkey\","
+    }
+   ],
+   "score": 35
+  },
+  {
+   "category": "commands",
+   "change": "added",
+   "value": "keychain:add",
+   "evidence": [
+    {
+     "file": "app.js",
+     "line": 77094,
+     "snippet": "id: \"keychain:add\","
+    }
+   ],
+   "score": 50,
+   "why": [
+    "keywords: keychain"
+   ]
+  },
+  {
+   "category": "commands",
+   "change": "added",
+   "value": "sheet:back",
+   "evidence": [
+    {
+     "file": "app.js",
+     "line": 85801,
+     "snippet": "id: \"sheet:back\","
+    }
+   ],
+   "score": 35
+  },
+  {
+   "category": "commands",
+   "change": "added",
+   "value": "sheet:close",
+   "evidence": [
+    {
+     "file": "app.js",
+     "line": 85795,
+     "snippet": "id: \"sheet:close\","
+    }
+   ],
+   "score": 35
+  },
+  {
+   "category": "commands",
+   "change": "added",
+   "value": "switcher:search-file-menu",
+   "evidence": [
+    {
+     "file": "app.js",
+     "line": 152880,
+     "snippet": "id: \"switcher:search-file-menu\","
+    }
+   ],
+   "score": 35
+  },
+  {
+   "category": "commands",
+   "change": "added",
+   "value": "sync-log:filter",
+   "evidence": [
+    {
+     "file": "app.js",
+     "line": 154629,
+     "snippet": "id: \"sync-log:filter\","
+    }
+   ],
+   "score": 50,
+   "why": [
+    "keywords: sync"
+   ]
+  },
+  {
+   "category": "commands",
+   "change": "added",
+   "value": "tab-row:navigation",
+   "evidence": [
+    {
+     "file": "app.js",
+     "line": 86324,
+     "snippet": "id: \"tab-row:navigation\","
+    }
+   ],
+   "score": 35
+  },
+  {
+   "category": "commands",
+   "change": "added",
+   "value": "tab-switcher:done",
+   "evidence": [
+    {
+     "file": "app.js",
+     "line": 86401,
+     "snippet": "id: \"tab-switcher:done\","
+    },
+    {
+     "file": "app.js",
+     "line": 86018,
+     "snippet": "id: \"tab-switcher:done\","
+    }
+   ],
+   "score": 35
+  },
+  {
+   "category": "commands",
+   "change": "added",
+   "value": "tab-switcher:new",
+   "evidence": [
+    {
+     "file": "app.js",
+     "line": 86381,
+     "snippet": "id: \"tab-switcher:new\","
+    },
+    {
+     "file": "app.js",
+     "line": 86033,
+     "snippet": "id: \"tab-switcher:new\","
+    }
+   ],
+   "score": 35
+  },
+  {
+   "category": "commands",
+   "change": "added",
+   "value": "tab-switcher:tabs",
+   "evidence": [
+    {
+     "file": "app.js",
+     "line": 86387,
+     "snippet": "id: \"tab-switcher:tabs\","
+    },
+    {
+     "file": "app.js",
+     "line": 86024,
+     "snippet": "id: \"tab-switcher:tabs\","
+    }
+   ],
+   "score": 35
+  },
+  {
+   "category": "commands",
+   "change": "added",
+   "value": "toolbar:keyboard",
+   "evidence": [
+    {
+     "file": "app.js",
+     "line": 87156,
+     "snippet": "id: \"toolbar:keyboard\","
+    }
+   ],
+   "score": 35
+  },
+  {
+   "category": "configKeys",
+   "change": "added",
+   "value": "mobileNativeInterface",
+   "evidence": [
+    {
+     "file": "app.js",
+     "line": 162177,
+     "snippet": "Q.useNativeMenu = Bv.isOffered() && this.vault.getConfig(\"mobileNativeInterface\");"
+    },
+    {
+     "file": "app.js",
+     "line": 85546,
+     "snippet": "return o.isOffered() && !!this.app.vault.getConfig(\"mobileNativeInterface\")"
+    }
+   ],
+   "score": 30
+  },
+  {
+   "category": "configKeys",
+   "change": "added",
+   "value": "mobileNavbarCommands",
+   "evidence": [
+    {
+     "file": "app.js",
+     "line": 86119,
+     "snippet": "Qhe() ? r = this.app.vault.getConfig(\"mobileNavbarCommands\") : i = 1 / 0;"
+    },
+    {
+     "file": "app.js",
+     "line": 85285,
+     "snippet": "… !Qhe() || Yi.get(\"navbar\")[0]?.hidden !== !1 || this.app.vault.getConfig(\"mobileNavbarCommands\").some(d => this.app.commands.editorCommands[d]?.editorCheckCall…"
+    }
+   ],
+   "score": 30
+  },
+  {
+   "category": "configKeys",
+   "change": "added",
+   "value": "mobileToolbarButtons",
+   "evidence": [
+    {
+     "file": "app.js",
+     "line": 87539,
+     "snippet": "let n = this.barEl ? [...new Set(t.vault.getConfig(\"mobileToolbarButtons\"))].filter(s => Object.hasOwn(qS, s) || !!i.findCommand(s)) : null,"
+    }
+   ],
+   "score": 30
+  },
+  {
+   "category": "configKeys",
+   "change": "added",
+   "value": "newFileTemplate",
+   "evidence": [
+    {
+     "file": "app.js",
+     "line": 161538,
+     "snippet": "let k = e.getConfig(\"newFileTemplate\"),"
+    },
+    {
+     "file": "app.js",
+     "line": 61919,
+     "snippet": "return this.vault.getConfig(\"newFileTemplate\") ? this.getNewNotePaths().includes(t) : Bl(e).content.trim() === \"\""
+    },
+    {
+     "file": "app.js",
+     "line": 61887,
+     "snippet": "s = this.vault.getConfig(\"newFileTemplate\");"
+    }
+   ],
+   "score": 30
+  },
+  {
+   "category": "configKeys",
+   "change": "removed",
+   "value": "tag-pane-fold",
+   "evidence": [
+    {
+     "file": "app.js",
+     "line": 138376,
+     "snippet": "…Tags(), a = Object.keys(n), s = this.tagDoms = {}, l = this.app.loadLocalStorage(\"tag-pane-fold\"), c = new Set(l || null);"
+    }
+   ],
+   "score": 21
+  },
+  {
+   "category": "domains",
+   "change": "removed",
+   "value": "code.google.com",
+   "evidence": [
+    {
+     "file": "lib/readability.js",
+     "line": 19,
+     "snippet": "* available at: http://code.google.com/p/arc90labs-readability"
+    }
+   ],
+   "score": 8,
+   "why": [
+    "only in bundled third-party code"
+   ],
+   "vendorOnly": true
+  },
+  {
+   "category": "domains",
+   "change": "removed",
+   "value": "minify-js.com",
+   "evidence": [
+    {
+     "file": "lib/readability.js",
+     "line": 25,
+     "snippet": "* 2. Run source through https://minify-js.com with default settings"
+    }
+   ],
+   "score": 8,
+   "why": [
+    "only in bundled third-party code"
+   ],
+   "vendorOnly": true
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "app.css",
+   "evidence": [
+    {
+     "file": "app.css"
+    }
+   ],
+   "beforeSize": 600178,
+   "afterSize": 684723
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "app.js",
+   "evidence": [
+    {
+     "file": "app.js"
+    }
+   ],
+   "beforeSize": 3365654,
+   "afterSize": 3805469
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "enhance.js",
+   "evidence": [
+    {
+     "file": "enhance.js"
+    }
+   ],
+   "beforeSize": 12681,
+   "afterSize": 12871
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "help.js",
+   "evidence": [
+    {
+     "file": "help.js"
+    }
+   ],
+   "beforeSize": 401432,
+   "afterSize": 407156
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n.js",
+   "evidence": [
+    {
+     "file": "i18n.js"
+    }
+   ],
+   "beforeSize": 135998,
+   "afterSize": 143320
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/am.txt",
+   "evidence": [
+    {
+     "file": "i18n/am.txt"
+    }
+   ],
+   "beforeSize": 130831,
+   "afterSize": 138578
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/ar.txt",
+   "evidence": [
+    {
+     "file": "i18n/ar.txt"
+    }
+   ],
+   "beforeSize": 121621,
+   "afterSize": 128956
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/be.txt",
+   "evidence": [
+    {
+     "file": "i18n/be.txt"
+    }
+   ],
+   "beforeSize": 148822,
+   "afterSize": 157558
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/bg.txt",
+   "evidence": [
+    {
+     "file": "i18n/bg.txt"
+    }
+   ],
+   "beforeSize": 160750,
+   "afterSize": 169603
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/bn.txt",
+   "evidence": [
+    {
+     "file": "i18n/bn.txt"
+    }
+   ],
+   "beforeSize": 197132,
+   "afterSize": 208631
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/ca.txt",
+   "evidence": [
+    {
+     "file": "i18n/ca.txt"
+    }
+   ],
+   "beforeSize": 92360,
+   "afterSize": 97652
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/cs.txt",
+   "evidence": [
+    {
+     "file": "i18n/cs.txt"
+    }
+   ],
+   "beforeSize": 89060,
+   "afterSize": 95179
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/da.txt",
+   "evidence": [
+    {
+     "file": "i18n/da.txt"
+    }
+   ],
+   "beforeSize": 78560,
+   "afterSize": 83095
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/de.txt",
+   "evidence": [
+    {
+     "file": "i18n/de.txt"
+    }
+   ],
+   "beforeSize": 93026,
+   "afterSize": 98843
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/el.txt",
+   "evidence": [
+    {
+     "file": "i18n/el.txt"
+    }
+   ],
+   "beforeSize": 164819,
+   "afterSize": 175610
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/en-GB.txt",
+   "evidence": [
+    {
+     "file": "i18n/en-GB.txt"
+    }
+   ],
+   "beforeSize": 7615,
+   "afterSize": 7762
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/es.txt",
+   "evidence": [
+    {
+     "file": "i18n/es.txt"
+    }
+   ],
+   "beforeSize": 90690,
+   "afterSize": 95999
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/fa.txt",
+   "evidence": [
+    {
+     "file": "i18n/fa.txt"
+    }
+   ],
+   "beforeSize": 135621,
+   "afterSize": 143379
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/fi.txt",
+   "evidence": [
+    {
+     "file": "i18n/fi.txt"
+    }
+   ],
+   "beforeSize": 84650,
+   "afterSize": 89978
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/fr.txt",
+   "evidence": [
+    {
+     "file": "i18n/fr.txt"
+    }
+   ],
+   "beforeSize": 97528,
+   "afterSize": 103309
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/ga.txt",
+   "evidence": [
+    {
+     "file": "i18n/ga.txt"
+    }
+   ],
+   "beforeSize": 91999,
+   "afterSize": 97635
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/gl.txt",
+   "evidence": [
+    {
+     "file": "i18n/gl.txt"
+    }
+   ],
+   "beforeSize": 89369,
+   "afterSize": 94293
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/he.txt",
+   "evidence": [
+    {
+     "file": "i18n/he.txt"
+    }
+   ],
+   "beforeSize": 107911,
+   "afterSize": 114474
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/hu.txt",
+   "evidence": [
+    {
+     "file": "i18n/hu.txt"
+    }
+   ],
+   "beforeSize": 98692,
+   "afterSize": 104298
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/id.txt",
+   "evidence": [
+    {
+     "file": "i18n/id.txt"
+    }
+   ],
+   "beforeSize": 80785,
+   "afterSize": 85460
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/it.txt",
+   "evidence": [
+    {
+     "file": "i18n/it.txt"
+    }
+   ],
+   "beforeSize": 87281,
+   "afterSize": 92633
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/ja.txt",
+   "evidence": [
+    {
+     "file": "i18n/ja.txt"
+    }
+   ],
+   "beforeSize": 116002,
+   "afterSize": 122222
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/ka.txt",
+   "evidence": [
+    {
+     "file": "i18n/ka.txt"
+    }
+   ],
+   "beforeSize": 210909,
+   "afterSize": 224080
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/kab.txt",
+   "evidence": [
+    {
+     "file": "i18n/kab.txt"
+    }
+   ],
+   "beforeSize": 87213,
+   "afterSize": 92306
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/km.txt",
+   "evidence": [
+    {
+     "file": "i18n/km.txt"
+    }
+   ],
+   "beforeSize": 209326,
+   "afterSize": 222201
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/ko.txt",
+   "evidence": [
+    {
+     "file": "i18n/ko.txt"
+    }
+   ],
+   "beforeSize": 98619,
+   "afterSize": 104111
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/lv.txt",
+   "evidence": [
+    {
+     "file": "i18n/lv.txt"
+    }
+   ],
+   "beforeSize": 88897,
+   "afterSize": 94172
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/mapping.txt",
+   "evidence": [
+    {
+     "file": "i18n/mapping.txt"
+    }
+   ],
+   "beforeSize": 99822,
+   "afterSize": 106025
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/ms.txt",
+   "evidence": [
+    {
+     "file": "i18n/ms.txt"
+    }
+   ],
+   "beforeSize": 82512,
+   "afterSize": 87109
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/ne.txt",
+   "evidence": [
+    {
+     "file": "i18n/ne.txt"
+    }
+   ],
+   "beforeSize": 214304,
+   "afterSize": 226141
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/nl.txt",
+   "evidence": [
+    {
+     "file": "i18n/nl.txt"
+    }
+   ],
+   "beforeSize": 86046,
+   "afterSize": 91133
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/no.txt",
+   "evidence": [
+    {
+     "file": "i18n/no.txt"
+    }
+   ],
+   "beforeSize": 78567,
+   "afterSize": 83216
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/pl.txt",
+   "evidence": [
+    {
+     "file": "i18n/pl.txt"
+    }
+   ],
+   "beforeSize": 88207,
+   "afterSize": 89216
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/pt-BR.txt",
+   "evidence": [
+    {
+     "file": "i18n/pt-BR.txt"
+    }
+   ],
+   "beforeSize": 87761,
+   "afterSize": 92792
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/pt.txt",
+   "evidence": [
+    {
+     "file": "i18n/pt.txt"
+    }
+   ],
+   "beforeSize": 88281,
+   "afterSize": 93518
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/ro.txt",
+   "evidence": [
+    {
+     "file": "i18n/ro.txt"
+    }
+   ],
+   "beforeSize": 95328,
+   "afterSize": 100820
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/ru.txt",
+   "evidence": [
+    {
+     "file": "i18n/ru.txt"
+    }
+   ],
+   "beforeSize": 153962,
+   "afterSize": 162951
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/sa.txt",
+   "evidence": [
+    {
+     "file": "i18n/sa.txt"
+    }
+   ],
+   "beforeSize": 221035,
+   "afterSize": 234892
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/si.txt",
+   "evidence": [
+    {
+     "file": "i18n/si.txt"
+    }
+   ],
+   "beforeSize": 204851,
+   "afterSize": 215419
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/sk.txt",
+   "evidence": [
+    {
+     "file": "i18n/sk.txt"
+    }
+   ],
+   "beforeSize": 91639,
+   "afterSize": 97230
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/sq.txt",
+   "evidence": [
+    {
+     "file": "i18n/sq.txt"
+    }
+   ],
+   "beforeSize": 94051,
+   "afterSize": 99295
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/sr.txt",
+   "evidence": [
+    {
+     "file": "i18n/sr.txt"
+    }
+   ],
+   "beforeSize": 144022,
+   "afterSize": 152669
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/sv.txt",
+   "evidence": [
+    {
+     "file": "i18n/sv.txt"
+    }
+   ],
+   "beforeSize": 82179,
+   "afterSize": 87266
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/ta.txt",
+   "evidence": [
+    {
+     "file": "i18n/ta.txt"
+    }
+   ],
+   "beforeSize": 220828,
+   "afterSize": 236585
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/th.txt",
+   "evidence": [
+    {
+     "file": "i18n/th.txt"
+    }
+   ],
+   "beforeSize": 185704,
+   "afterSize": 199917
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/tr.txt",
+   "evidence": [
+    {
+     "file": "i18n/tr.txt"
+    }
+   ],
+   "beforeSize": 88494,
+   "afterSize": 93388
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/uk.txt",
+   "evidence": [
+    {
+     "file": "i18n/uk.txt"
+    }
+   ],
+   "beforeSize": 147501,
+   "afterSize": 156484
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/uz.txt",
+   "evidence": [
+    {
+     "file": "i18n/uz.txt"
+    }
+   ],
+   "beforeSize": 90738,
+   "afterSize": 96239
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/vi.txt",
+   "evidence": [
+    {
+     "file": "i18n/vi.txt"
+    }
+   ],
+   "beforeSize": 105920,
+   "afterSize": 111345
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/zh-TW.txt",
+   "evidence": [
+    {
+     "file": "i18n/zh-TW.txt"
+    }
+   ],
+   "beforeSize": 71923,
+   "afterSize": 76300
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "i18n/zh.txt",
+   "evidence": [
+    {
+     "file": "i18n/zh.txt"
+    }
+   ],
+   "beforeSize": 72832,
+   "afterSize": 77059
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "lib/codemirror/markdown.js",
+   "evidence": [
+    {
+     "file": "lib/codemirror/markdown.js"
+    }
+   ],
+   "beforeSize": 45355,
+   "afterSize": 45486
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "lib/defuddle.full.js",
+   "evidence": [
+    {
+     "file": "lib/defuddle.full.js"
+    }
+   ],
+   "beforeSize": 750220,
+   "afterSize": 781728
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "main.js",
+   "evidence": [
+    {
+     "file": "main.js"
+    }
+   ],
+   "beforeSize": 220175,
+   "afterSize": 232328
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "package.json",
+   "evidence": [
+    {
+     "file": "package.json"
+    }
+   ],
+   "beforeSize": 260,
+   "afterSize": 260
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "quicklook.css",
+   "evidence": [
+    {
+     "file": "quicklook.css"
+    }
+   ],
+   "beforeSize": 105786,
+   "afterSize": 110821
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "quicklook.js",
+   "evidence": [
+    {
+     "file": "quicklook.js"
+    }
+   ],
+   "beforeSize": 634942,
+   "afterSize": 639938
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "sim.js",
+   "evidence": [
+    {
+     "file": "sim.js"
+    }
+   ],
+   "beforeSize": 17868,
+   "afterSize": 17861
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "starter.js",
+   "evidence": [
+    {
+     "file": "starter.js"
+    }
+   ],
+   "beforeSize": 454909,
+   "afterSize": 472539
+  },
+  {
+   "category": "files",
+   "change": "changed",
+   "value": "worker.js",
+   "evidence": [
+    {
+     "file": "worker.js"
+    }
+   ],
+   "beforeSize": 197865,
+   "afterSize": 200084
+  },
+  {
+   "category": "files",
+   "change": "removed",
+   "value": "lib/readability.d.ts",
+   "evidence": [
+    {
+     "file": "lib/readability.d.ts"
+    }
+   ],
+   "size": 1621
+  },
+  {
+   "category": "files",
+   "change": "removed",
+   "value": "lib/readability.js",
+   "evidence": [
+    {
+     "file": "lib/readability.js"
+    }
+   ],
+   "size": 32556
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "callout.type.danger",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "callout.type.danger = \"Danger\""
+    }
+   ],
+   "score": 15,
+   "text": "Danger",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "callout.type.failure",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "callout.type.failure = \"Failure\""
+    }
+   ],
+   "score": 15,
+   "text": "Failure",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "callout.type.note",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "callout.type.note = \"Note\""
+    }
+   ],
+   "score": 15,
+   "text": "Note",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "callout.type.summary",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "callout.type.summary = \"Summary\""
+    }
+   ],
+   "score": 15,
+   "text": "Summary",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "commands.findInView",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "commands.findInView = \"Find in view\""
+    }
+   ],
+   "score": 15,
+   "text": "Find in view",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "editor.linkSuggestion.placeholderFootnote",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "editor.linkSuggestion.placeholderFootnote = \"Footnote\""
+    }
+   ],
+   "score": 15,
+   "text": "Footnote",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "editor.search.labelFindMode",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "editor.search.labelFindMode = \"Find or replace\""
+    }
+   ],
+   "score": 15,
+   "text": "Find or replace",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "editor.search.labelModeReplace",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "editor.search.labelModeReplace = \"Find and replace\""
+    }
+   ],
+   "score": 15,
+   "text": "Find and replace",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.datePicker.buttonClear",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.datePicker.buttonClear = \"Clear\""
+    }
+   ],
+   "score": 15,
+   "text": "Clear",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.datePicker.buttonNextMonth",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.datePicker.buttonNextMonth = \"Next month\""
+    }
+   ],
+   "score": 15,
+   "text": "Next month",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.datePicker.buttonNow",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.datePicker.buttonNow = \"Now\""
+    }
+   ],
+   "score": 15,
+   "text": "Now",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.datePicker.buttonPreviousMonth",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.datePicker.buttonPreviousMonth = \"Previous month\""
+    }
+   ],
+   "score": 15,
+   "text": "Previous month",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.datePicker.buttonToday",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.datePicker.buttonToday = \"Today\""
+    }
+   ],
+   "score": 15,
+   "text": "Today",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.datePicker.labelCalendar",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.datePicker.labelCalendar = \"Choose date\""
+    }
+   ],
+   "score": 15,
+   "text": "Choose date",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.datePicker.labelTime",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.datePicker.labelTime = \"Choose time\""
+    }
+   ],
+   "score": 15,
+   "text": "Choose time",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.find",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.find = \"Find\""
+    }
+   ],
+   "score": 15,
+   "text": "Find",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.labelCommands",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.labelCommands = \"Commands\""
+    }
+   ],
+   "score": 15,
+   "text": "Commands",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.labelMenu",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.labelMenu = \"Menu\""
+    }
+   ],
+   "score": 15,
+   "text": "Menu",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.labelNoMenuItems",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.labelNoMenuItems = \"No menu items found.\""
+    }
+   ],
+   "score": 15,
+   "text": "No menu items found.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.menu.addPropertyShort",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.menu.addPropertyShort = \"Property\""
+    }
+   ],
+   "score": 15,
+   "text": "Property",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.menu.copyAsMarkdown",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.menu.copyAsMarkdown = \"Copy as Markdown\""
+    }
+   ],
+   "score": 15,
+   "text": "Copy as Markdown",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.menu.copyLink",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.menu.copyLink = \"Copy link\""
+    }
+   ],
+   "score": 15,
+   "text": "Copy link",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.menu.duplicate",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.menu.duplicate = \"Duplicate\""
+    }
+   ],
+   "score": 15,
+   "text": "Duplicate",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.menu.findInNote",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.menu.findInNote = \"Find in note\""
+    }
+   ],
+   "score": 15,
+   "text": "Find in note",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.menu.makeCopy",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.menu.makeCopy = \"Make a copy\""
+    }
+   ],
+   "score": 15,
+   "text": "Make a copy",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.menu.move",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.menu.move = \"Move\""
+    }
+   ],
+   "score": 15,
+   "text": "Move",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.mobile.newMenu.base",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.mobile.newMenu.base = \"Base\""
+    }
+   ],
+   "score": 15,
+   "text": "Base",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.mobile.newMenu.canvas",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.mobile.newMenu.canvas = \"Canvas\""
+    }
+   ],
+   "score": 15,
+   "text": "Canvas",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.mobile.newMenu.capture",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.mobile.newMenu.capture = \"Capture\""
+    }
+   ],
+   "score": 15,
+   "text": "Capture",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.mobile.newMenu.note",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.mobile.newMenu.note = \"Note\""
+    }
+   ],
+   "score": 15,
+   "text": "Note",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.mobile.newMenu.title",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.mobile.newMenu.title = \"New\""
+    }
+   ],
+   "score": 15,
+   "text": "New",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.msgSwitchedToSource",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.msgSwitchedToSource = \"Switched default view for new tabs to Source.\""
+    }
+   ],
+   "score": 15,
+   "text": "Switched default view for new tabs to Source.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.navigation",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.navigation = \"Navigation\""
+    }
+   ],
+   "score": 15,
+   "text": "Navigation",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.promptSearch",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.promptSearch = \"Search...\""
+    }
+   ],
+   "score": 15,
+   "text": "Search...",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.promptSearchMenu",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.promptSearchMenu = \"Search menu...\""
+    }
+   ],
+   "score": 15,
+   "text": "Search menu...",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.sidebarCollapseLeft",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.sidebarCollapseLeft = \"Collapse left sidebar\""
+    }
+   ],
+   "score": 15,
+   "text": "Collapse left sidebar",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.sidebarCollapseRight",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.sidebarCollapseRight = \"Collapse right sidebar\""
+    }
+   ],
+   "score": 15,
+   "text": "Collapse right sidebar",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.sidebarExpandLeft",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.sidebarExpandLeft = \"Expand left sidebar\""
+    }
+   ],
+   "score": 15,
+   "text": "Expand left sidebar",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.sidebarExpandRight",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.sidebarExpandRight = \"Expand right sidebar\""
+    }
+   ],
+   "score": 15,
+   "text": "Expand right sidebar",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.startScreen.buttonCreateVaultConfirm",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.startScreen.buttonCreateVaultConfirm = \"Create vault\""
+    }
+   ],
+   "score": 15,
+   "text": "Create vault",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.startScreen.labelNewVaultSettingsCopyHint",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.startScreen.labelNewVaultSettingsCopyHint = \"Copies settings, plugins, themes, snippets and hotkeys. Open tabs and bookmarks stay behind.\""
+    }
+   ],
+   "score": 15,
+   "text": "Copies settings, plugins, themes, snippets and hotkeys. Open tabs and bookmarks stay behind.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.startScreen.labelNewVaultSettingsEmptyHint",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.startScreen.labelNewVaultSettingsEmptyHint = \"Starts with default settings, with no plugins or themes.\""
+    }
+   ],
+   "score": 15,
+   "text": "Starts with default settings, with no plugins or themes.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.startScreen.mobile.buttonDiscardAction",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.startScreen.mobile.buttonDiscardAction = \"Discard action\""
+    }
+   ],
+   "score": 40,
+   "why": [
+    "string ships but no first-party code references it yet (possible unreleased UI)"
+   ],
+   "text": "Discard action",
+   "referenced": false
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.startScreen.mobile.labelPendingAction",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.startScreen.mobile.labelPendingAction = \"Pending action\""
+    }
+   ],
+   "score": 40,
+   "why": [
+    "string ships but no first-party code references it yet (possible unreleased UI)"
+   ],
+   "text": "Pending action",
+   "referenced": false
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.startScreen.mobile.labelPendingActionForVault",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.startScreen.mobile.labelPendingActionForVault = \"Pending action for {{vault}}\""
+    }
+   ],
+   "score": 40,
+   "why": [
+    "string ships but no first-party code references it yet (possible unreleased UI)"
+   ],
+   "text": "Pending action for {{vault}}",
+   "referenced": false
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.startScreen.mobile.msgLinkVaultNotFound",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.startScreen.mobile.msgLinkVaultNotFound = \"This link is for a vault named “{{vault}}”, which isn't on this device.\""
+    }
+   ],
+   "score": 40,
+   "why": [
+    "string ships but no first-party code references it yet (possible unreleased UI)"
+   ],
+   "text": "This link is for a vault named “{{vault}}”, which isn't on this device.",
+   "referenced": false
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.startScreen.msgSettingsCopyFailed",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.startScreen.msgSettingsCopyFailed = \"Some settings could not be copied from the other vault. This vault opened with the settings that could be copied.\""
+    }
+   ],
+   "score": 15,
+   "text": "Some settings could not be copied from the other vault. This vault opened with the settings that could be copied.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.startScreen.msgVaultFolderExists",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.startScreen.msgVaultFolderExists = \"A folder with this name already exists in this location.\""
+    }
+   ],
+   "score": 30,
+   "why": [
+    "keywords: location"
+   ],
+   "text": "A folder with this name already exists in this location.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.startScreen.optionNewVaultSettingsCopy",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.startScreen.optionNewVaultSettingsCopy = \"Settings from a vault\""
+    }
+   ],
+   "score": 15,
+   "text": "Settings from a vault",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "interface.startScreen.optionNewVaultSettingsEmpty",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.startScreen.optionNewVaultSettingsEmpty = \"Default settings\""
+    }
+   ],
+   "score": 15,
+   "text": "Default settings",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "menuItems.backlinks",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "menuItems.backlinks = \"Backlinks\""
+    }
+   ],
+   "score": 15,
+   "text": "Backlinks",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "menuItems.properties",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "menuItems.properties = \"Properties\""
+    }
+   ],
+   "score": 15,
+   "text": "Properties",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.backlinks.optionBacklinkInDocumentAllTabsDesc",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.backlinks.optionBacklinkInDocumentAllTabsDesc = \"Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.\""
+    }
+   ],
+   "score": 15,
+   "text": "Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.commandPalette.actionGoToHotkeys",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.commandPalette.actionGoToHotkeys = \"Go to hotkeys\""
+    }
+   ],
+   "score": 15,
+   "text": "Go to hotkeys",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.commandPalette.labelBackToCommands",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.commandPalette.labelBackToCommands = \"Back to command results from {{command}}\""
+    }
+   ],
+   "score": 15,
+   "text": "Back to command results from {{command}}",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.commandPalette.labelPinCommand",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.commandPalette.labelPinCommand = \"Pin command\""
+    }
+   ],
+   "score": 15,
+   "text": "Pin command",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.commandPalette.labelUnpinCommand",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.commandPalette.labelUnpinCommand = \"Unpin command\""
+    }
+   ],
+   "score": 15,
+   "text": "Unpin command",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.noteComposer.actionMergeNotes",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.noteComposer.actionMergeNotes = \"Merge {{count}} notes\""
+    }
+   ],
+   "score": 15,
+   "text": "Merge {{count}} notes",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.noteComposer.buttonIntoNewNote",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.noteComposer.buttonIntoNewNote = \"Into new note\""
+    }
+   ],
+   "score": 15,
+   "text": "Into new note",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.noteComposer.labelMergeContents",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.noteComposer.labelMergeContents = \"Add the contents of “{{source}}” to “{{destination}}”?\""
+    }
+   ],
+   "score": 15,
+   "text": "Add the contents of “{{source}}” to “{{destination}}”?",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.noteComposer.labelMergeContents_plural",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.noteComposer.labelMergeContents_plural = \"Add the contents of {{count}} notes to “{{destination}}”?\""
+    }
+   ],
+   "score": 15,
+   "text": "Add the contents of {{count}} notes to “{{destination}}”?",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.noteComposer.labelMergeNotes",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.noteComposer.labelMergeNotes = \"Merge notes\""
+    }
+   ],
+   "score": 15,
+   "text": "Merge notes",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.noteComposer.labelMergePermanentDelete",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.noteComposer.labelMergePermanentDelete = \"Choosing Merge will permanently delete the source note.\""
+    }
+   ],
+   "score": 15,
+   "text": "Choosing Merge will permanently delete the source note.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.noteComposer.labelMergePermanentDelete_plural",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.noteComposer.labelMergePermanentDelete_plural = \"Choosing Merge will permanently delete the source notes.\""
+    }
+   ],
+   "score": 15,
+   "text": "Choosing Merge will permanently delete the source notes.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.noteComposer.labelMergeSystemTrash",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.noteComposer.labelMergeSystemTrash = \"Choosing Merge will move the source note to your system trash.\""
+    }
+   ],
+   "score": 15,
+   "text": "Choosing Merge will move the source note to your system trash.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.noteComposer.labelMergeSystemTrash_plural",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.noteComposer.labelMergeSystemTrash_plural = \"Choosing Merge will move the source notes to your system trash.\""
+    }
+   ],
+   "score": 15,
+   "text": "Choosing Merge will move the source notes to your system trash.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.noteComposer.labelMergeVaultTrash",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.noteComposer.labelMergeVaultTrash = \"Choosing Merge will move the source note to the “.trash” folder in your vault.\""
+    }
+   ],
+   "score": 15,
+   "text": "Choosing Merge will move the source note to the “.trash” folder in your vault.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.noteComposer.labelMergeVaultTrash_plural",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.noteComposer.labelMergeVaultTrash_plural = \"Choosing Merge will move the source notes to the “.trash” folder in your vault.\""
+    }
+   ],
+   "score": 15,
+   "text": "Choosing Merge will move the source notes to the “.trash” folder in your vault.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.noteComposer.labelSkippedItems",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.noteComposer.labelSkippedItems = \"{{count}} other item will be skipped.\""
+    }
+   ],
+   "score": 15,
+   "text": "{{count}} other item will be skipped.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.noteComposer.labelSkippedItems_plural",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.noteComposer.labelSkippedItems_plural = \"{{count}} other items will be skipped.\""
+    }
+   ],
+   "score": 15,
+   "text": "{{count}} other items will be skipped.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.noteComposer.msgMergeStopped",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.noteComposer.msgMergeStopped = \"Stopped merging at “{{file}}”. Merged {{count}} of {{total}} notes into “{{destination}}”.\""
+    }
+   ],
+   "score": 15,
+   "text": "Stopped merging at “{{file}}”. Merged {{count}} of {{total}} notes into “{{destination}}”.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.properties.actionRevealProperty",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.properties.actionRevealProperty = \"Reveal in property list\""
+    }
+   ],
+   "score": 15,
+   "text": "Reveal in property list",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.quickSwitcher.actionSearchCurrentFileMenu",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.quickSwitcher.actionSearchCurrentFileMenu = \"Search current file menu\""
+    }
+   ],
+   "score": 15,
+   "text": "Search current file menu",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.quickSwitcher.buttonFiles",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.quickSwitcher.buttonFiles = \"Files\""
+    }
+   ],
+   "score": 15,
+   "text": "Files",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.quickSwitcher.instructionSearchMenu",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.quickSwitcher.instructionSearchMenu = \"to search menu\""
+    }
+   ],
+   "score": 15,
+   "text": "to search menu",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.quickSwitcher.labelBackToFiles",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.quickSwitcher.labelBackToFiles = \"Back to file results from {{filename}}\""
+    }
+   ],
+   "score": 15,
+   "text": "Back to file results from {{filename}}",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.quickSwitcher.labelSearchFileMenu",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.quickSwitcher.labelSearchFileMenu = \"Search file menu\""
+    }
+   ],
+   "score": 15,
+   "text": "Search file menu",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.sync.labelFilter",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.sync.labelFilter = \"Filter\""
+    }
+   ],
+   "score": 30,
+   "why": [
+    "keywords: sync"
+   ],
+   "text": "Filter",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.tagPane.actionMoveTo",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.tagPane.actionMoveTo = \"Move to...\""
+    }
+   ],
+   "score": 15,
+   "text": "Move to...",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.tagPane.buttonMerge",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.tagPane.buttonMerge = \"Merge\""
+    }
+   ],
+   "score": 15,
+   "text": "Merge",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.tagPane.instructionMoveToNew",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.tagPane.instructionMoveToNew = \"to move into a new tag\""
+    }
+   ],
+   "score": 15,
+   "text": "to move into a new tag",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.tagPane.labelAndMore",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.tagPane.labelAndMore = \"and {{count}} more\""
+    }
+   ],
+   "score": 15,
+   "text": "and {{count}} more",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.tagPane.labelDragMoveInto",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.tagPane.labelDragMoveInto = \"Move into {{tag}}\""
+    }
+   ],
+   "score": 15,
+   "text": "Move into {{tag}}",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.tagPane.labelDragMoveToTopLevel",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.tagPane.labelDragMoveToTopLevel = \"Move to the top level\""
+    }
+   ],
+   "score": 15,
+   "text": "Move to the top level",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.tagPane.labelMergeTags",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.tagPane.labelMergeTags = \"Merge tags\""
+    }
+   ],
+   "score": 15,
+   "text": "Merge tags",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.tagPane.labelNestedTags",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.tagPane.labelNestedTags = \"{{count}} nested tag\""
+    }
+   ],
+   "score": 15,
+   "text": "{{count}} nested tag",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.tagPane.labelNestedTags_plural",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.tagPane.labelNestedTags_plural = \"{{count}} nested tags\""
+    }
+   ],
+   "score": 15,
+   "text": "{{count}} nested tags",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.tagPane.labelNoTagsToMoveTo",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.tagPane.labelNoTagsToMoveTo = \"No matching tags.\""
+    }
+   ],
+   "score": 15,
+   "text": "No matching tags.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.tagPane.labelTopLevel",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.tagPane.labelTopLevel = \"Top level\""
+    }
+   ],
+   "score": 15,
+   "text": "Top level",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.tagPane.msgMergeExisting",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.tagPane.msgMergeExisting = \"{{newTag}} already exists. {{oldTag}} will be merged into it.\""
+    }
+   ],
+   "score": 15,
+   "text": "{{newTag}} already exists. {{oldTag}} will be merged into it.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.tagPane.msgMergeNested",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.tagPane.msgMergeNested = \"These nested tags will also be merged:\""
+    }
+   ],
+   "score": 15,
+   "text": "These nested tags will also be merged:",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.tagPane.msgMergeNestedOnly",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.tagPane.msgMergeNestedOnly = \"These nested tags already exist and will be merged:\""
+    }
+   ],
+   "score": 15,
+   "text": "These nested tags already exist and will be merged:",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.tagPane.msgMergedInNotes",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.tagPane.msgMergedInNotes = \"Merged in {{count}} note\""
+    }
+   ],
+   "score": 15,
+   "text": "Merged in {{count}} note",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.tagPane.msgMergedInNotes_plural",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.tagPane.msgMergedInNotes_plural = \"Merged in {{count}} notes\""
+    }
+   ],
+   "score": 15,
+   "text": "Merged in {{count}} notes",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.tagPane.msgNotesNotChanged",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.tagPane.msgNotesNotChanged = \"Couldn't change {{count}} note:\""
+    }
+   ],
+   "score": 15,
+   "text": "Couldn't change {{count}} note:",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.tagPane.msgNotesNotChanged_plural",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.tagPane.msgNotesNotChanged_plural = \"Couldn't change {{count}} notes:\""
+    }
+   ],
+   "score": 15,
+   "text": "Couldn't change {{count}} notes:",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.tagPane.msgNotesWillChange",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.tagPane.msgNotesWillChange = \"{{count}} note will change.\""
+    }
+   ],
+   "score": 15,
+   "text": "{{count}} note will change.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.tagPane.msgNotesWillChange_plural",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.tagPane.msgNotesWillChange_plural = \"{{count}} notes will change.\""
+    }
+   ],
+   "score": 15,
+   "text": "{{count}} notes will change.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.tagPane.msgRenameFailed",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.tagPane.msgRenameFailed = \"Failed to rename tag: {{message}}\""
+    }
+   ],
+   "score": 15,
+   "text": "Failed to rename tag: {{message}}",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.tagPane.msgRenameIntoSubtree",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.tagPane.msgRenameIntoSubtree = \"A tag can't be moved inside itself.\""
+    }
+   ],
+   "score": 15,
+   "text": "A tag can't be moved inside itself.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.tagPane.msgRenamedInNotes",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.tagPane.msgRenamedInNotes = \"Renamed in {{count}} note\""
+    }
+   ],
+   "score": 15,
+   "text": "Renamed in {{count}} note",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.tagPane.msgRenamedInNotes_plural",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.tagPane.msgRenamedInNotes_plural = \"Renamed in {{count}} notes\""
+    }
+   ],
+   "score": 15,
+   "text": "Renamed in {{count}} notes",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.tagPane.msgRenaming",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.tagPane.msgRenaming = \"Renaming tags... {{done}}/{{total}}\""
+    }
+   ],
+   "score": 15,
+   "text": "Renaming tags... {{done}}/{{total}}",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "plugins.tagPane.promptTypeTag",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.tagPane.promptTypeTag = \"Type a tag to move into\""
+    }
+   ],
+   "score": 15,
+   "text": "Type a tag to move into",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.about.labelCommercialLicenseCheckFailed",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.about.labelCommercialLicenseCheckFailed = \"Unable to verify license: \""
+    }
+   ],
+   "score": 30,
+   "why": [
+    "keywords: license"
+   ],
+   "text": "Unable to verify license: ",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.about.option24HourTime",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.about.option24HourTime = \"24-hour time\""
+    }
+   ],
+   "score": 15,
+   "text": "24-hour time",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.about.optionDateFormat",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.about.optionDateFormat = \"Date format\""
+    }
+   ],
+   "score": 15,
+   "text": "Date format",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.about.optionDateFormatDefault",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.about.optionDateFormatDefault = \"Default (based on locale)\""
+    }
+   ],
+   "score": 15,
+   "text": "Default (based on locale)",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.about.optionDateFormatDescription",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.about.optionDateFormatDescription = \"Choose how dates are displayed throughout the app.\""
+    }
+   ],
+   "score": 15,
+   "text": "Choose how dates are displayed throughout the app.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.about.optionDigits",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.about.optionDigits = \"Digits\""
+    }
+   ],
+   "score": 15,
+   "text": "Digits",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.about.optionDigitsDefault",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.about.optionDigitsDefault = \"Default ({{digits}})\""
+    }
+   ],
+   "score": 15,
+   "text": "Default ({{digits}})",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.about.optionDigitsDescription",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.about.optionDigitsDescription = \"Choose the digits used in daily note names, templates and other formatted dates.\""
+    }
+   ],
+   "score": 15,
+   "text": "Choose the digits used in daily note names, templates and other formatted dates.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.about.optionFirstDayOfWeek",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.about.optionFirstDayOfWeek = \"First day of week\""
+    }
+   ],
+   "score": 15,
+   "text": "First day of week",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.about.optionFirstDayOfWeekDefault",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.about.optionFirstDayOfWeekDefault = \"Default ({{day}})\""
+    }
+   ],
+   "score": 15,
+   "text": "Default ({{day}})",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.about.optionFirstDayOfWeekDescription",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.about.optionFirstDayOfWeekDescription = \"Choose which day weeks start on in calendars.\""
+    }
+   ],
+   "score": 15,
+   "text": "Choose which day weeks start on in calendars.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.about.optionFormats",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.about.optionFormats = \"Formats\""
+    }
+   ],
+   "score": 15,
+   "text": "Formats",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.account.messageLoggingIn",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.account.messageLoggingIn = \"Logging in...\""
+    }
+   ],
+   "score": 30,
+   "why": [
+    "keywords: account"
+   ],
+   "text": "Logging in...",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.actionCreateFolder",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.actionCreateFolder = \"Create folder “{{path}}”\""
+    }
+   ],
+   "score": 15,
+   "text": "Create folder “{{path}}”",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.appearance.optionNativeInterface",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.appearance.optionNativeInterface = \"Native interface\""
+    }
+   ],
+   "score": 15,
+   "text": "Native interface",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.appearance.optionNativeInterfaceAndroidDesc",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.appearance.optionNativeInterfaceAndroidDesc = \"Use Android's bars, menus and dialogs, in your theme's colors.\""
+    }
+   ],
+   "score": 15,
+   "text": "Use Android's bars, menus and dialogs, in your theme's colors.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.appearance.optionNativeInterfaceDesc",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.appearance.optionNativeInterfaceDesc = \"Use iOS buttons, menus, and search fields. They will not be affected by your theme.\""
+    }
+   ],
+   "score": 15,
+   "text": "Use iOS buttons, menus, and search fields. They will not be affected by your theme.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.editor.optionDefaultNewTabViewSource",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.editor.optionDefaultNewTabViewSource = \"Source\""
+    }
+   ],
+   "score": 15,
+   "text": "Source",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.file.msgNewFileTemplateNotFound",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.file.msgNewFileTemplateNotFound = \"Template file “{{template}}” not found.\""
+    }
+   ],
+   "score": 15,
+   "text": "Template file “{{template}}” not found.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.file.optionNewFileTemplate",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.file.optionNewFileTemplate = \"Default template for new notes\""
+    }
+   ],
+   "score": 15,
+   "text": "Default template for new notes",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.file.optionNewFileTemplateDescription",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.file.optionNewFileTemplateDescription = \"Used whenever you create a blank note, such as with New note, the file explorer, Canvas and links to notes that don’t exist yet. Daily notes\""
+    }
+   ],
+   "score": 15,
+   "text": "Used whenever you create a blank note, such as with New note, the file explorer, Canvas and links to notes that don’t exist yet. Daily notes and Unique notes use their own templates.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.hotkeys.labelFilter",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.hotkeys.labelFilter = \"Filter\""
+    }
+   ],
+   "score": 15,
+   "text": "Filter",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.hotkeys.labelFilterByHotkey",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.hotkeys.labelFilterByHotkey = \"Filter by hotkey\""
+    }
+   ],
+   "score": 15,
+   "text": "Filter by hotkey",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.interface.optionControls",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.interface.optionControls = \"Controls\""
+    }
+   ],
+   "score": 15,
+   "text": "Controls",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.actionAddPhotos",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.actionAddPhotos = \"Add {{count}} photo\""
+    }
+   ],
+   "score": 15,
+   "text": "Add {{count}} photo",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.actionAddPhotos_plural",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.actionAddPhotos_plural = \"Add {{count}} photos\""
+    }
+   ],
+   "score": 15,
+   "text": "Add {{count}} photos",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.actionAllPhotos",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.actionAllPhotos = \"All photos\""
+    }
+   ],
+   "score": 15,
+   "text": "All photos",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.actionDiscardDrawing",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.actionDiscardDrawing = \"Discard\""
+    }
+   ],
+   "score": 15,
+   "text": "Discard",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.actionSaveScanAsImages",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.actionSaveScanAsImages = \"Save as image\""
+    }
+   ],
+   "score": 15,
+   "text": "Save as image",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.actionSaveScanAsImages_plural",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.actionSaveScanAsImages_plural = \"Save as images\""
+    }
+   ],
+   "score": 15,
+   "text": "Save as images",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.actionSaveScanAsPdf",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.actionSaveScanAsPdf = \"Save as PDF\""
+    }
+   ],
+   "score": 15,
+   "text": "Save as PDF",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.actionSwitchCamera",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.actionSwitchCamera = \"Switch camera\""
+    }
+   ],
+   "score": 30,
+   "why": [
+    "keywords: camera"
+   ],
+   "text": "Switch camera",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.keyBackspace",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.keyBackspace = \"Backspace\""
+    }
+   ],
+   "score": 15,
+   "text": "Backspace",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.keyCodeLanguage",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.keyCodeLanguage = \"Code block language\""
+    }
+   ],
+   "score": 15,
+   "text": "Code block language",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.keyCopied",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.keyCopied = \"Copied\""
+    }
+   ],
+   "score": 15,
+   "text": "Copied",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.keyDeselectAll",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.keyDeselectAll = \"Deselect all\""
+    }
+   ],
+   "score": 15,
+   "text": "Deselect all",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.keyHighlightColor",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.keyHighlightColor = \"Highlight color\""
+    }
+   ],
+   "score": 15,
+   "text": "Highlight color",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.keyReturn",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.keyReturn = \"Return\""
+    }
+   ],
+   "score": 15,
+   "text": "Return",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.keySelect",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.keySelect = \"Select\""
+    }
+   ],
+   "score": 15,
+   "text": "Select",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.keySelectBlock",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.keySelectBlock = \"Select block\""
+    }
+   ],
+   "score": 15,
+   "text": "Select block",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.labelCameraDenied",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.labelCameraDenied = \"Allow camera access in Settings to take a photo.\""
+    }
+   ],
+   "score": 30,
+   "why": [
+    "keywords: camera"
+   ],
+   "text": "Allow camera access in Settings to take a photo.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.labelCameraUnavailable",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.labelCameraUnavailable = \"No camera is available.\""
+    }
+   ],
+   "score": 30,
+   "why": [
+    "keywords: camera"
+   ],
+   "text": "No camera is available.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.labelDefaults",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.labelDefaults = \"Defaults\""
+    }
+   ],
+   "score": 15,
+   "text": "Defaults",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.labelDrawingColor",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.labelDrawingColor = \"Color\""
+    }
+   ],
+   "score": 15,
+   "text": "Color",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.labelMoreCommands",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.labelMoreCommands = \"More commands\""
+    }
+   ],
+   "score": 15,
+   "text": "More commands",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.msgDiscardDrawing",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.msgDiscardDrawing = \"Discard this drawing?\""
+    }
+   ],
+   "score": 15,
+   "text": "Discard this drawing?",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.msgDrawingSaveFailed",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.msgDrawingSaveFailed = \"Couldn't save the drawing\""
+    }
+   ],
+   "score": 15,
+   "text": "Couldn't save the drawing",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.msgScanSaveFailed",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.msgScanSaveFailed = \"Couldn't save the scan\""
+    }
+   ],
+   "score": 15,
+   "text": "Couldn't save the scan",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.msgScannerUnavailable",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.msgScannerUnavailable = \"Couldn't open the scanner\""
+    }
+   ],
+   "score": 15,
+   "text": "Couldn't open the scanner",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.optionAttachMenuCamera",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.optionAttachMenuCamera = \"Camera\""
+    }
+   ],
+   "score": 30,
+   "why": [
+    "keywords: camera"
+   ],
+   "text": "Camera",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.optionAttachMenuDrawing",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.optionAttachMenuDrawing = \"Drawing\""
+    }
+   ],
+   "score": 15,
+   "text": "Drawing",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.optionAttachMenuFiles",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.optionAttachMenuFiles = \"Files\""
+    }
+   ],
+   "score": 15,
+   "text": "Files",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.optionAttachMenuPhotos",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.optionAttachMenuPhotos = \"Photos\""
+    }
+   ],
+   "score": 15,
+   "text": "Photos",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.optionAttachMenuScan",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.optionAttachMenuScan = \"Scan\""
+    }
+   ],
+   "score": 15,
+   "text": "Scan",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.optionBlockKeyboard",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.optionBlockKeyboard = \"Block keyboard\""
+    }
+   ],
+   "score": 15,
+   "text": "Block keyboard",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.optionConfigureNavbarDesc",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.optionConfigureNavbarDesc = \"Choose the buttons along the bottom of the screen.\""
+    }
+   ],
+   "score": 15,
+   "text": "Choose the buttons along the bottom of the screen.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.optionConfigureToolbarButtonsDesc",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.optionConfigureToolbarButtonsDesc = \"Choose the buttons above the keyboard.\""
+    }
+   ],
+   "score": 15,
+   "text": "Choose the buttons above the keyboard.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.optionContextualOptions",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.optionContextualOptions = \"Contextual options\""
+    }
+   ],
+   "score": 15,
+   "text": "Contextual options",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.optionDrawingBlack",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.optionDrawingBlack = \"Black\""
+    }
+   ],
+   "score": 15,
+   "text": "Black",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.optionDrawingEraser",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.optionDrawingEraser = \"Eraser\""
+    }
+   ],
+   "score": 15,
+   "text": "Eraser",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.optionDrawingMarker",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.optionDrawingMarker = \"Marker\""
+    }
+   ],
+   "score": 15,
+   "text": "Marker",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.optionDrawingMedium",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.optionDrawingMedium = \"Medium\""
+    }
+   ],
+   "score": 15,
+   "text": "Medium",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.optionDrawingPen",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.optionDrawingPen = \"Pen\""
+    }
+   ],
+   "score": 15,
+   "text": "Pen",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.optionDrawingThick",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.optionDrawingThick = \"Thick\""
+    }
+   ],
+   "score": 15,
+   "text": "Thick",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.optionDrawingThin",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.optionDrawingThin = \"Thin\""
+    }
+   ],
+   "score": 15,
+   "text": "Thin",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.optionEditorCommands",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.optionEditorCommands = \"Editor commands\""
+    }
+   ],
+   "score": 15,
+   "text": "Editor commands",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.optionEditorToolbar",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.optionEditorToolbar = \"Editor toolbar\""
+    }
+   ],
+   "score": 15,
+   "text": "Editor toolbar",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.optionFormattingKeyboard",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.optionFormattingKeyboard = \"Formatting keyboard\""
+    }
+   ],
+   "score": 15,
+   "text": "Formatting keyboard",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.optionMoreLanguages",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.optionMoreLanguages = \"More languages\""
+    }
+   ],
+   "score": 15,
+   "text": "More languages",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.optionPlainText",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.optionPlainText = \"Plain text\""
+    }
+   ],
+   "score": 15,
+   "text": "Plain text",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.optionPullDownCommand",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.optionPullDownCommand = \"Pull-down command\""
+    }
+   ],
+   "score": 15,
+   "text": "Pull-down command",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.mobileToolbar.optionSystemKeyboard",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.optionSystemKeyboard = \"System keyboard\""
+    }
+   ],
+   "score": 15,
+   "text": "System keyboard",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.msgFailedToCreateFolder",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.msgFailedToCreateFolder = \"Could not create folder “{{path}}”.\""
+    }
+   ],
+   "score": 15,
+   "text": "Could not create folder “{{path}}”.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.msgFolderNameInvalidCharacters",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.msgFolderNameInvalidCharacters = \"Folder name cannot contain any of these characters: \""
+    }
+   ],
+   "score": 15,
+   "text": "Folder name cannot contain any of these characters: ",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.msgFolderNameStartsWithDot",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.msgFolderNameStartsWithDot = \"Folder name cannot start with a dot.\""
+    }
+   ],
+   "score": 15,
+   "text": "Folder name cannot start with a dot.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.noFolderPlaceholder",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.noFolderPlaceholder = \"No folder selected\""
+    }
+   ],
+   "score": 15,
+   "text": "No folder selected",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.policy.labelBlocked",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.policy.labelBlocked = \"Blocked\""
+    }
+   ],
+   "score": 15,
+   "text": "Blocked",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.policy.labelRequired",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.policy.labelRequired = \"Required\""
+    }
+   ],
+   "score": 15,
+   "text": "Required",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.policy.msgManagedPluginProblem",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.policy.msgManagedPluginProblem = \"There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.\""
+    }
+   ],
+   "score": 15,
+   "text": "There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.policy.msgManagedPluginUnavailable",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.policy.msgManagedPluginUnavailable = \"Plugin “{{name}}” can't be enabled until your organization's copy is available. See \"Show debug info\" for details.\""
+    }
+   ],
+   "score": 15,
+   "text": "Plugin “{{name}}” can't be enabled until your organization's copy is available. See \"Show debug info\" for details.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.policy.msgPluginManagedByPolicy",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.policy.msgPluginManagedByPolicy = \"Plugin “{{name}}” is managed by your organization's policy.\""
+    }
+   ],
+   "score": 15,
+   "text": "Plugin “{{name}}” is managed by your organization's policy.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.policy.msgPluginNeedsNewerApp",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.policy.msgPluginNeedsNewerApp = \"Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.\""
+    }
+   ],
+   "score": 15,
+   "text": "Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.policy.msgPluginNotPermitted",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.policy.msgPluginNotPermitted = \"Plugin “{{name}}” is not permitted by your organization's policy.\""
+    }
+   ],
+   "score": 15,
+   "text": "Plugin “{{name}}” is not permitted by your organization's policy.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.policy.tooltipNotPermittedByPolicy",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.policy.tooltipNotPermittedByPolicy = \"Not permitted by your organization's policy.\""
+    }
+   ],
+   "score": 15,
+   "text": "Not permitted by your organization's policy.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.policy.tooltipRequiredByPolicy",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.policy.tooltipRequiredByPolicy = \"Required by your organization's policy.\""
+    }
+   ],
+   "score": 15,
+   "text": "Required by your organization's policy.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.policy.tooltipTurnedOffByPolicy",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.policy.tooltipTurnedOffByPolicy = \"Turned off by your organization's policy.\""
+    }
+   ],
+   "score": 15,
+   "text": "Turned off by your organization's policy.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "setting.thirdPartyPlugin.labelFilter",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.thirdPartyPlugin.labelFilter = \"Filter\""
+    }
+   ],
+   "score": 15,
+   "text": "Filter",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "table.actionAlignDefault",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "table.actionAlignDefault = \"Reset column alignment\""
+    }
+   ],
+   "score": 15,
+   "text": "Reset column alignment",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "added",
+   "value": "table.actionDeleteTable",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "table.actionDeleteTable = \"Delete table\""
+    }
+   ],
+   "score": 15,
+   "text": "Delete table",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "changed",
+   "value": "commands.searchReplaceCurrentFile",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "commands.searchReplaceCurrentFile = \"Find and replace in note\""
+    }
+   ],
+   "score": 12,
+   "before": "Search & replace in current file",
+   "after": "Find and replace in note",
+   "text": "Find and replace in note",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "changed",
+   "value": "commands.toggleSourceMode",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "commands.toggleSourceMode = \"Toggle source mode\""
+    }
+   ],
+   "score": 12,
+   "before": "Toggle Live Preview/Source mode",
+   "after": "Toggle source mode",
+   "text": "Toggle source mode",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "changed",
+   "value": "interface.menu.toggleReadingView",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.menu.toggleReadingView = \"Read\""
+    }
+   ],
+   "score": 12,
+   "before": "Reading view",
+   "after": "Read",
+   "text": "Read",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "changed",
+   "value": "interface.menu.toggleSourceMode",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.menu.toggleSourceMode = \"Source\""
+    }
+   ],
+   "score": 12,
+   "before": "Source mode",
+   "after": "Source",
+   "text": "Source",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "changed",
+   "value": "interface.msgSwitchedToEdit",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.msgSwitchedToEdit = \"Switched default view for new tabs to Edit.\""
+    }
+   ],
+   "score": 12,
+   "before": "Switched default view mode to editing view.",
+   "after": "Switched default view for new tabs to Edit.",
+   "text": "Switched default view for new tabs to Edit.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "changed",
+   "value": "interface.msgSwitchedToRead",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.msgSwitchedToRead = \"Switched default view for new tabs to Read.\""
+    }
+   ],
+   "score": 12,
+   "before": "Switched default view mode to reading view.",
+   "after": "Switched default view for new tabs to Read.",
+   "text": "Switched default view for new tabs to Read.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "changed",
+   "value": "interface.startScreen.msgEmptyVaultName",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.startScreen.msgEmptyVaultName = \"Enter a name for the vault.\""
+    }
+   ],
+   "score": 12,
+   "before": "Vault name cannot be empty.",
+   "after": "Enter a name for the vault.",
+   "text": "Enter a name for the vault.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "changed",
+   "value": "interface.startScreen.msgInvalidFolder",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.startScreen.msgInvalidFolder = \"Choose a folder for the vault.\""
+    }
+   ],
+   "score": 12,
+   "before": "Please pick a valid folder.",
+   "after": "Choose a folder for the vault.",
+   "text": "Choose a folder for the vault.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "changed",
+   "value": "menuItems.readingView",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "menuItems.readingView = \"Read\""
+    }
+   ],
+   "score": 12,
+   "before": "Reading View",
+   "after": "Read",
+   "text": "Read",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "changed",
+   "value": "menuItems.sourceMode",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "menuItems.sourceMode = \"Source\""
+    }
+   ],
+   "score": 12,
+   "before": "Source Mode",
+   "after": "Source",
+   "text": "Source",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "changed",
+   "value": "plugins.editorStatus.editLivePreview",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.editorStatus.editLivePreview = \"Edit\""
+    }
+   ],
+   "score": 12,
+   "before": "Live Preview",
+   "after": "Edit",
+   "text": "Edit",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "changed",
+   "value": "plugins.editorStatus.editSource",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.editorStatus.editSource = \"Source\""
+    }
+   ],
+   "score": 12,
+   "before": "Source mode",
+   "after": "Source",
+   "text": "Source",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "changed",
+   "value": "plugins.editorStatus.read",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.editorStatus.read = \"Read\""
+    }
+   ],
+   "score": 12,
+   "before": "Reading",
+   "after": "Read",
+   "text": "Read",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "changed",
+   "value": "plugins.fileExplorer.actionChangeSort",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.fileExplorer.actionChangeSort = \"Sort\""
+    }
+   ],
+   "score": 12,
+   "before": "Change sort order",
+   "after": "Sort",
+   "text": "Sort",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "changed",
+   "value": "plugins.fileRecovery.labelNoHistoryFound",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.fileRecovery.labelNoHistoryFound = \"No snapshots found.\""
+    }
+   ],
+   "score": 12,
+   "before": "Snapshots found.",
+   "after": "No snapshots found.",
+   "text": "No snapshots found.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "changed",
+   "value": "plugins.noteComposer.actionMergeFile",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.noteComposer.actionMergeFile = \"Merge file with...\""
+    }
+   ],
+   "score": 12,
+   "before": "Merge entire file with...",
+   "after": "Merge file with...",
+   "text": "Merge file with...",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "changed",
+   "value": "plugins.pagePreview.labelSourceEditor",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.pagePreview.labelSourceEditor = \"Edit and Source\""
+    }
+   ],
+   "score": 12,
+   "before": "Editing view",
+   "after": "Edit and Source",
+   "text": "Edit and Source",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "changed",
+   "value": "plugins.pagePreview.labelSourcePreview",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.pagePreview.labelSourcePreview = \"Read\""
+    }
+   ],
+   "score": 12,
+   "before": "Reading view",
+   "after": "Read",
+   "text": "Read",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "changed",
+   "value": "plugins.sync.labelIcloudDriveWarning",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.sync.labelIcloudDriveWarning = \"iCloud Drive may sync your Documents and Desktop folders, which can conflict with Obsidian Sync.\""
+    }
+   ],
+   "score": 48,
+   "why": [
+    "keywords: sync, cloud",
+    "wording change touches: cloud, sync"
+   ],
+   "before": "If you are using iCloud Drive, your Documents and Desktop folders might be synced by iCloud. This could cause conflicts with Obsidian Sync.",
+   "after": "iCloud Drive may sync your Documents and Desktop folders, which can conflict with Obsidian Sync.",
+   "text": "iCloud Drive may sync your Documents and Desktop folders, which can conflict with Obsidian Sync.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "changed",
+   "value": "plugins.sync.labelThirdPartySyncWarningDesc",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.sync.labelThirdPartySyncWarningDesc = \"This folder seems to be synced by {{service}}. Using Obsidian Sync with it too can cause conflicts or data loss.\""
+    }
+   ],
+   "score": 48,
+   "why": [
+    "keywords: sync",
+    "wording change touches: sync"
+   ],
+   "before": "Warning: Your vault seems to be using {{service}} as a third party sync service. If you use Obsidian Sync with this vault, you may run into conflicts, file corruption, or data loss.",
+   "after": "This folder seems to be synced by {{service}}. Using Obsidian Sync with it too can cause conflicts or data loss.",
+   "text": "This folder seems to be synced by {{service}}. Using Obsidian Sync with it too can cause conflicts or data loss.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "changed",
+   "value": "setting.editor.optionDefaultNewTabViewEditing",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.editor.optionDefaultNewTabViewEditing = \"Edit\""
+    }
+   ],
+   "score": 12,
+   "before": "Editing view",
+   "after": "Edit",
+   "text": "Edit",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "changed",
+   "value": "setting.editor.optionDefaultNewTabViewReading",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.editor.optionDefaultNewTabViewReading = \"Read\""
+    }
+   ],
+   "score": 12,
+   "before": "Reading view",
+   "after": "Read",
+   "text": "Read",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "callout.type.important",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "callout.type.important = \"Important\""
+    }
+   ],
+   "score": 11,
+   "text": "Important",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "commands.searchCurrentFile",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "commands.searchCurrentFile = \"Search current file\""
+    }
+   ],
+   "score": 11,
+   "text": "Search current file",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "interface.menu.replace",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.menu.replace = \"Replace...\""
+    }
+   ],
+   "score": 11,
+   "text": "Replace...",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "interface.startScreen.labelNewVaultLocationPreview",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.startScreen.labelNewVaultLocationPreview = \"Your new vault will be placed in: \""
+    }
+   ],
+   "score": 21,
+   "why": [
+    "keywords: location"
+   ],
+   "text": "Your new vault will be placed in: ",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "interface.startScreen.optionNewVaultLocationDescription",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.startScreen.optionNewVaultLocationDescription = \"Pick a place to put your new vault.\""
+    }
+   ],
+   "score": 21,
+   "why": [
+    "keywords: location"
+   ],
+   "text": "Pick a place to put your new vault.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "menuItems.find",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "menuItems.find = \"Find\""
+    }
+   ],
+   "score": 11,
+   "text": "Find",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "plugins.backlinks.menuOptBacklinksInDocument",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.backlinks.menuOptBacklinksInDocument = \"Backlinks in document\""
+    }
+   ],
+   "score": 11,
+   "text": "Backlinks in document",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "plugins.backlinks.optionBacklinkInDocumentDesc",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.backlinks.optionBacklinkInDocumentDesc = \"Make backlinks visible in new tabs by default.\""
+    }
+   ],
+   "score": 11,
+   "text": "Make backlinks visible in new tabs by default.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "plugins.bookmarks.actionCollapseAll",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.bookmarks.actionCollapseAll = \"Collapse all\""
+    }
+   ],
+   "score": 11,
+   "text": "Collapse all",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "plugins.canvas.actionDuplicate",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.canvas.actionDuplicate = \"Duplicate\""
+    }
+   ],
+   "score": 11,
+   "text": "Duplicate",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "plugins.fileExplorer.menuOptMakeCopy",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.fileExplorer.menuOptMakeCopy = \"Make a copy\""
+    }
+   ],
+   "score": 11,
+   "text": "Make a copy",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "plugins.fileExplorer.menuOptMakeCopyMac",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.fileExplorer.menuOptMakeCopyMac = \"Duplicate\""
+    }
+   ],
+   "score": 11,
+   "text": "Duplicate",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "plugins.noteComposer.labelConfirmFileMerge",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.noteComposer.labelConfirmFileMerge = \"Are you sure you want to merge “{{file}}” into “{{destination}}”? “{{file}}” will be deleted.\""
+    }
+   ],
+   "score": 11,
+   "text": "Are you sure you want to merge “{{file}}” into “{{destination}}”? “{{file}}” will be deleted.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "plugins.noteComposer.labelMergeFile",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.noteComposer.labelMergeFile = \"Merge file\""
+    }
+   ],
+   "score": 11,
+   "text": "Merge file",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "plugins.noteComposer.optionConfirmFileMerge",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.noteComposer.optionConfirmFileMerge = \"Confirm file merge\""
+    }
+   ],
+   "score": 11,
+   "text": "Confirm file merge",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "plugins.noteComposer.optionConfirmFileMergeDescription",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.noteComposer.optionConfirmFileMergeDescription = \"Prompt before merge two files.\""
+    }
+   ],
+   "score": 11,
+   "text": "Prompt before merge two files.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "plugins.publish.labelNavigationModalTitle",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.publish.labelNavigationModalTitle = \"Navigation\""
+    }
+   ],
+   "score": 21,
+   "why": [
+    "keywords: publish"
+   ],
+   "text": "Navigation",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "plugins.search.promptStartSearch",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.search.promptStartSearch = \"Search...\""
+    }
+   ],
+   "score": 11,
+   "text": "Search...",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "plugins.tagPane.actionCollapseAll",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.tagPane.actionCollapseAll = \"Collapse all\""
+    }
+   ],
+   "score": 11,
+   "text": "Collapse all",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "plugins.tagPane.actionExpandAll",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.tagPane.actionExpandAll = \"Expand all\""
+    }
+   ],
+   "score": 11,
+   "text": "Expand all",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "setting.about.labelLicenseKey",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.about.labelLicenseKey = \"License key\""
+    }
+   ],
+   "score": 21,
+   "why": [
+    "keywords: license"
+   ],
+   "text": "License key",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "setting.corePlugin.tooltipRequiredByPolicy",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.corePlugin.tooltipRequiredByPolicy = \"Required by your organization's policy.\""
+    }
+   ],
+   "score": 11,
+   "text": "Required by your organization's policy.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "setting.corePlugin.tooltipTurnedOffByPolicy",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.corePlugin.tooltipTurnedOffByPolicy = \"Turned off by your organization's policy.\""
+    }
+   ],
+   "score": 11,
+   "text": "Turned off by your organization's policy.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "setting.editor.optionDefaultEditingMode",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.editor.optionDefaultEditingMode = \"Default editing mode\""
+    }
+   ],
+   "score": 11,
+   "text": "Default editing mode",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "setting.editor.optionDefaultEditingModeDescription",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.editor.optionDefaultEditingModeDescription = \"The default editing mode a new tab will start with.\""
+    }
+   ],
+   "score": 11,
+   "text": "The default editing mode a new tab will start with.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "setting.editor.optionDefaultEditingModeLivePreview",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.editor.optionDefaultEditingModeLivePreview = \"Live Preview\""
+    }
+   ],
+   "score": 11,
+   "text": "Live Preview",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "setting.editor.optionDefaultEditingModeSource",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.editor.optionDefaultEditingModeSource = \"Source mode\""
+    }
+   ],
+   "score": 11,
+   "text": "Source mode",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "setting.interface.optionMobile",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.interface.optionMobile = \"Mobile\""
+    }
+   ],
+   "score": 11,
+   "text": "Mobile",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "setting.mobileToolbar.name",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.name = \"Toolbar\""
+    }
+   ],
+   "score": 11,
+   "text": "Toolbar",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "setting.mobileToolbar.optionAttachFile",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.optionAttachFile = \"Choose file\""
+    }
+   ],
+   "score": 11,
+   "text": "Choose file",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "setting.mobileToolbar.optionMoreToolbarOptions",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.optionMoreToolbarOptions = \"More toolbar options\""
+    }
+   ],
+   "score": 11,
+   "text": "More toolbar options",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "setting.mobileToolbar.placeholderSelectQuickAction",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.placeholderSelectQuickAction = \"Select Quick Action...\""
+    }
+   ],
+   "score": 11,
+   "text": "Select Quick Action...",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "setting.thirdPartyPlugin.msgPluginNotPermitted",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.thirdPartyPlugin.msgPluginNotPermitted = \"Plugin “{{name}}” is not permitted by your organization's policy.\""
+    }
+   ],
+   "score": 11,
+   "text": "Plugin “{{name}}” is not permitted by your organization's policy.",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "setting.thirdPartyPlugin.placeholderCommunityPlugins",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.thirdPartyPlugin.placeholderCommunityPlugins = \"Search community plugins...\""
+    }
+   ],
+   "score": 11,
+   "text": "Search community plugins...",
+   "referenced": true
+  },
+  {
+   "category": "i18n",
+   "change": "removed",
+   "value": "setting.thirdPartyPlugin.tooltipNotPermittedByPolicy",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.thirdPartyPlugin.tooltipNotPermittedByPolicy = \"Not permitted by your organization's policy.\""
+    }
+   ],
+   "score": 11,
+   "text": "Not permitted by your organization's policy.",
+   "referenced": true
+  },
+  {
+   "category": "ipc",
+   "change": "added",
+   "value": "authorize-unc-host",
+   "evidence": [
+    {
+     "file": "main.js",
+     "line": 6346,
+     "snippet": "}), r.ipcMain.on(\"authorize-unc-host\", async (i, s, p) => {"
+    },
+    {
+     "file": "app.js",
+     "line": 56337,
+     "snippet": "return electron.ipcRenderer.sendSync(\"authorize-unc-host\", o, t)"
+    }
+   ],
+   "score": 60,
+   "why": [
+    "keywords: authorize"
+   ]
+  },
+  {
+   "category": "urls",
+   "change": "added",
+   "value": "https://community.obsidian.md",
+   "evidence": [
+    {
+     "file": "app.js",
+     "line": 58076,
+     "snippet": "coe = \"https://community.obsidian.md\","
+    }
+   ],
+   "score": 20
+  },
+  {
+   "category": "urls",
+   "change": "added",
+   "value": "https://obsidian.md/",
+   "evidence": [
+    {
+     "file": "app.js",
+     "line": 129125,
+     "snippet": "…s.useragent = navigator.userAgent), $3e.test(o) && (s.httpreferrer = \"https://obsidian.md/\"), oq(o) && (s.addEventListener(\"dom-ready\", async () => {"
+    }
+   ],
+   "score": 20
+  },
+  {
+   "category": "urls",
+   "change": "added",
+   "value": "https://unpkg.com/defuddle@0.19.13/dist/index.full.js",
+   "evidence": [
+    {
+     "file": "lib/defuddle.full.js",
+     "line": 1,
+     "snippet": "// Source: https://unpkg.com/defuddle@0.19.13/dist/index.full.js"
+    }
+   ],
+   "score": 5,
+   "why": [
+    "only in bundled third-party code"
+   ],
+   "vendorOnly": true
+  },
+  {
+   "category": "urls",
+   "change": "removed",
+   "value": "http://code.google.com/p/arc90labs-readability",
+   "evidence": [
+    {
+     "file": "lib/readability.js",
+     "line": 19,
+     "snippet": "* available at: http://code.google.com/p/arc90labs-readability"
+    }
+   ],
+   "score": 4,
+   "why": [
+    "only in bundled third-party code"
+   ],
+   "vendorOnly": true
+  },
+  {
+   "category": "urls",
+   "change": "removed",
+   "value": "https://minify-js.com",
+   "evidence": [
+    {
+     "file": "lib/readability.js",
+     "line": 25,
+     "snippet": "* 2. Run source through https://minify-js.com with default settings"
+    }
+   ],
+   "score": 4,
+   "why": [
+    "only in bundled third-party code"
+   ],
+   "vendorOnly": true
+  },
+  {
+   "category": "urls",
+   "change": "removed",
+   "value": "https://releases.obsidian.md/youtube?v=",
+   "evidence": [
+    {
+     "file": "quicklook.js",
+     "line": 12713,
+     "snippet": "…= \"https:\" && /obsidian/i.test(navigator.userAgent) ? (r = \"https://releases.obsidian.md/youtube?v=\" + e[1], e[2] && (r += \"&start=\" + e[2])) : (r = \"https://ww…"
+    },
+    {
+     "file": "app.js",
+     "line": 79429,
+     "snippet": "…= \"https:\" && /obsidian/i.test(navigator.userAgent) ? (o = \"https://releases.obsidian.md/youtube?v=\" + t[1], t[2] && (o += \"&start=\" + t[2])) : (o = \"https://ww…"
+    }
+   ],
+   "score": 14
+  },
+  {
+   "category": "urls",
+   "change": "removed",
+   "value": "https://unpkg.com/browse/@mozilla/readability@0.4.4/",
+   "evidence": [
+    {
+     "file": "lib/readability.js",
+     "line": 24,
+     "snippet": "* 1. Retrieve source from https://unpkg.com/browse/@mozilla/readability@0.4.4/"
+    }
+   ],
+   "score": 4,
+   "why": [
+    "only in bundled third-party code"
+   ],
+   "vendorOnly": true
+  },
+  {
+   "category": "urls",
+   "change": "removed",
+   "value": "https://unpkg.com/defuddle@0.19.2/dist/index.full.js",
+   "evidence": [
+    {
+     "file": "lib/defuddle.full.js",
+     "line": 1,
+     "snippet": "// Source: https://unpkg.com/defuddle@0.19.2/dist/index.full.js"
+    }
+   ],
+   "score": 4,
+   "why": [
+    "only in bundled third-party code"
+   ],
+   "vendorOnly": true
+  }
+ ],
+ "notable": [
+  {
+   "category": "i18n-cluster",
+   "change": "added",
+   "value": "setting.about",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.about.labelCommercialLicenseCheckFailed = \"Unable to verify license: \""
+    }
+   ],
+   "title": "New UI string group setting.about (12 strings)",
+   "score": 83,
+   "why": [
+    "12 new UI strings under one prefix",
+    "keywords: license"
+   ],
+   "officialStatus": "mentioned",
+   "official": "mentioned (matched \"about\" in the 1.16.2 (public) notes)",
+   "strings": [
+    {
+     "key": "setting.about.labelCommercialLicenseCheckFailed",
+     "text": "Unable to verify license: ",
+     "referenced": true
+    },
+    {
+     "key": "setting.about.option24HourTime",
+     "text": "24-hour time",
+     "referenced": true
+    },
+    {
+     "key": "setting.about.optionDateFormat",
+     "text": "Date format",
+     "referenced": true
+    },
+    {
+     "key": "setting.about.optionDateFormatDefault",
+     "text": "Default (based on locale)",
+     "referenced": true
+    },
+    {
+     "key": "setting.about.optionDateFormatDescription",
+     "text": "Choose how dates are displayed throughout the app.",
+     "referenced": true
+    },
+    {
+     "key": "setting.about.optionDigits",
+     "text": "Digits",
+     "referenced": true
+    },
+    {
+     "key": "setting.about.optionDigitsDefault",
+     "text": "Default ({{digits}})",
+     "referenced": true
+    },
+    {
+     "key": "setting.about.optionDigitsDescription",
+     "text": "Choose the digits used in daily note names, templates and other formatted dates.",
+     "referenced": true
+    },
+    {
+     "key": "setting.about.optionFirstDayOfWeek",
+     "text": "First day of week",
+     "referenced": true
+    },
+    {
+     "key": "setting.about.optionFirstDayOfWeekDefault",
+     "text": "Default ({{day}})",
+     "referenced": true
+    },
+    {
+     "key": "setting.about.optionFirstDayOfWeekDescription",
+     "text": "Choose which day weeks start on in calendars.",
+     "referenced": true
+    },
+    {
+     "key": "setting.about.optionFormats",
+     "text": "Formats",
+     "referenced": true
+    }
+   ]
+  },
+  {
+   "category": "i18n-cluster",
+   "change": "added",
+   "value": "setting.mobileToolbar",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.mobileToolbar.actionSwitchCamera = \"Switch camera\""
+    }
+   ],
+   "title": "New UI string group setting.mobileToolbar (48 strings)",
+   "score": 83,
+   "why": [
+    "48 new UI strings under one prefix",
+    "keywords: camera"
+   ],
+   "officialStatus": "mentioned",
+   "official": "mentioned (matched \"Plain text\" in the 1.16.2 (public) notes)",
+   "strings": [
+    {
+     "key": "setting.mobileToolbar.actionSwitchCamera",
+     "text": "Switch camera",
+     "referenced": true
+    },
+    {
+     "key": "setting.mobileToolbar.labelCameraDenied",
+     "text": "Allow camera access in Settings to take a photo.",
+     "referenced": true
+    },
+    {
+     "key": "setting.mobileToolbar.labelCameraUnavailable",
+     "text": "No camera is available.",
+     "referenced": true
+    },
+    {
+     "key": "setting.mobileToolbar.optionAttachMenuCamera",
+     "text": "Camera",
+     "referenced": true
+    },
+    {
+     "key": "setting.mobileToolbar.actionAddPhotos",
+     "text": "Add {{count}} photo",
+     "referenced": true
+    },
+    {
+     "key": "setting.mobileToolbar.actionAddPhotos_plural",
+     "text": "Add {{count}} photos",
+     "referenced": true
+    },
+    {
+     "key": "setting.mobileToolbar.actionAllPhotos",
+     "text": "All photos",
+     "referenced": true
+    },
+    {
+     "key": "setting.mobileToolbar.actionDiscardDrawing",
+     "text": "Discard",
+     "referenced": true
+    },
+    {
+     "key": "setting.mobileToolbar.actionSaveScanAsImages",
+     "text": "Save as image",
+     "referenced": true
+    },
+    {
+     "key": "setting.mobileToolbar.actionSaveScanAsImages_plural",
+     "text": "Save as images",
+     "referenced": true
+    },
+    {
+     "key": "setting.mobileToolbar.actionSaveScanAsPdf",
+     "text": "Save as PDF",
+     "referenced": true
+    },
+    {
+     "key": "setting.mobileToolbar.keyBackspace",
+     "text": "Backspace",
+     "referenced": true
+    },
+    {
+     "key": "setting.mobileToolbar.keyCodeLanguage",
+     "text": "Code block language",
+     "referenced": true
+    },
+    {
+     "key": "setting.mobileToolbar.keyCopied",
+     "text": "Copied",
+     "referenced": true
+    },
+    {
+     "key": "setting.mobileToolbar.keyDeselectAll",
+     "text": "Deselect all",
+     "referenced": true
+    },
+    {
+     "key": "setting.mobileToolbar.keyHighlightColor",
+     "text": "Highlight color",
+     "referenced": true
+    },
+    {
+     "key": "setting.mobileToolbar.keyReturn",
+     "text": "Return",
+     "referenced": true
+    },
+    {
+     "key": "setting.mobileToolbar.keySelect",
+     "text": "Select",
+     "referenced": true
+    },
+    {
+     "key": "setting.mobileToolbar.keySelectBlock",
+     "text": "Select block",
+     "referenced": true
+    },
+    {
+     "key": "setting.mobileToolbar.labelDefaults",
+     "text": "Defaults",
+     "referenced": true
+    }
+   ]
+  },
+  {
+   "category": "i18n-cluster",
+   "change": "added",
+   "value": "interface",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.find = \"Find\""
+    }
+   ],
+   "title": "New UI string group interface (12 strings)",
+   "score": 73,
+   "why": [
+    "12 new UI strings under one prefix"
+   ],
+   "officialStatus": "absent",
+   "official": "not found in the notes for 1.15.1→1.16.2 (searched for: \"No menu items found\", \"Switched default view for new tabs to Source\", \"Search menu\", \"Collapse left sidebar\")",
+   "strings": [
+    {
+     "key": "interface.find",
+     "text": "Find",
+     "referenced": true
+    },
+    {
+     "key": "interface.labelCommands",
+     "text": "Commands",
+     "referenced": true
+    },
+    {
+     "key": "interface.labelMenu",
+     "text": "Menu",
+     "referenced": true
+    },
+    {
+     "key": "interface.labelNoMenuItems",
+     "text": "No menu items found.",
+     "referenced": true
+    },
+    {
+     "key": "interface.msgSwitchedToSource",
+     "text": "Switched default view for new tabs to Source.",
+     "referenced": true
+    },
+    {
+     "key": "interface.navigation",
+     "text": "Navigation",
+     "referenced": true
+    },
+    {
+     "key": "interface.promptSearch",
+     "text": "Search...",
+     "referenced": true
+    },
+    {
+     "key": "interface.promptSearchMenu",
+     "text": "Search menu...",
+     "referenced": true
+    },
+    {
+     "key": "interface.sidebarCollapseLeft",
+     "text": "Collapse left sidebar",
+     "referenced": true
+    },
+    {
+     "key": "interface.sidebarCollapseRight",
+     "text": "Collapse right sidebar",
+     "referenced": true
+    },
+    {
+     "key": "interface.sidebarExpandLeft",
+     "text": "Expand left sidebar",
+     "referenced": true
+    },
+    {
+     "key": "interface.sidebarExpandRight",
+     "text": "Expand right sidebar",
+     "referenced": true
+    }
+   ]
+  },
+  {
+   "category": "i18n-cluster",
+   "change": "added",
+   "value": "plugins.noteComposer",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.noteComposer.actionMergeNotes = \"Merge {{count}} notes\""
+    }
+   ],
+   "title": "New UI string group plugins.noteComposer (14 strings)",
+   "score": 73,
+   "why": [
+    "14 new UI strings under one prefix"
+   ],
+   "officialStatus": "mentioned",
+   "official": "mentioned (matched \"noteComposer\" in the 1.16.2 (public) notes)",
+   "strings": [
+    {
+     "key": "plugins.noteComposer.actionMergeNotes",
+     "text": "Merge {{count}} notes",
+     "referenced": true
+    },
+    {
+     "key": "plugins.noteComposer.buttonIntoNewNote",
+     "text": "Into new note",
+     "referenced": true
+    },
+    {
+     "key": "plugins.noteComposer.labelMergeContents",
+     "text": "Add the contents of “{{source}}” to “{{destination}}”?",
+     "referenced": true
+    },
+    {
+     "key": "plugins.noteComposer.labelMergeContents_plural",
+     "text": "Add the contents of {{count}} notes to “{{destination}}”?",
+     "referenced": true
+    },
+    {
+     "key": "plugins.noteComposer.labelMergeNotes",
+     "text": "Merge notes",
+     "referenced": true
+    },
+    {
+     "key": "plugins.noteComposer.labelMergePermanentDelete",
+     "text": "Choosing Merge will permanently delete the source note.",
+     "referenced": true
+    },
+    {
+     "key": "plugins.noteComposer.labelMergePermanentDelete_plural",
+     "text": "Choosing Merge will permanently delete the source notes.",
+     "referenced": true
+    },
+    {
+     "key": "plugins.noteComposer.labelMergeSystemTrash",
+     "text": "Choosing Merge will move the source note to your system trash.",
+     "referenced": true
+    },
+    {
+     "key": "plugins.noteComposer.labelMergeSystemTrash_plural",
+     "text": "Choosing Merge will move the source notes to your system trash.",
+     "referenced": true
+    },
+    {
+     "key": "plugins.noteComposer.labelMergeVaultTrash",
+     "text": "Choosing Merge will move the source note to the “.trash” folder in your vault.",
+     "referenced": true
+    },
+    {
+     "key": "plugins.noteComposer.labelMergeVaultTrash_plural",
+     "text": "Choosing Merge will move the source notes to the “.trash” folder in your vault.",
+     "referenced": true
+    },
+    {
+     "key": "plugins.noteComposer.labelSkippedItems",
+     "text": "{{count}} other item will be skipped.",
+     "referenced": true
+    },
+    {
+     "key": "plugins.noteComposer.labelSkippedItems_plural",
+     "text": "{{count}} other items will be skipped.",
+     "referenced": true
+    },
+    {
+     "key": "plugins.noteComposer.msgMergeStopped",
+     "text": "Stopped merging at “{{file}}”. Merged {{count}} of {{total}} notes into “{{destination}}”.",
+     "referenced": true
+    }
+   ]
+  },
+  {
+   "category": "i18n-cluster",
+   "change": "added",
+   "value": "plugins.tagPane",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "plugins.tagPane.actionMoveTo = \"Move to...\""
+    }
+   ],
+   "title": "New UI string group plugins.tagPane (26 strings)",
+   "score": 73,
+   "why": [
+    "26 new UI strings under one prefix"
+   ],
+   "officialStatus": "mentioned",
+   "official": "mentioned (matched \"Move to\" in the 1.16.2 (public) notes)",
+   "strings": [
+    {
+     "key": "plugins.tagPane.actionMoveTo",
+     "text": "Move to...",
+     "referenced": true
+    },
+    {
+     "key": "plugins.tagPane.buttonMerge",
+     "text": "Merge",
+     "referenced": true
+    },
+    {
+     "key": "plugins.tagPane.instructionMoveToNew",
+     "text": "to move into a new tag",
+     "referenced": true
+    },
+    {
+     "key": "plugins.tagPane.labelAndMore",
+     "text": "and {{count}} more",
+     "referenced": true
+    },
+    {
+     "key": "plugins.tagPane.labelDragMoveInto",
+     "text": "Move into {{tag}}",
+     "referenced": true
+    },
+    {
+     "key": "plugins.tagPane.labelDragMoveToTopLevel",
+     "text": "Move to the top level",
+     "referenced": true
+    },
+    {
+     "key": "plugins.tagPane.labelMergeTags",
+     "text": "Merge tags",
+     "referenced": true
+    },
+    {
+     "key": "plugins.tagPane.labelNestedTags",
+     "text": "{{count}} nested tag",
+     "referenced": true
+    },
+    {
+     "key": "plugins.tagPane.labelNestedTags_plural",
+     "text": "{{count}} nested tags",
+     "referenced": true
+    },
+    {
+     "key": "plugins.tagPane.labelNoTagsToMoveTo",
+     "text": "No matching tags.",
+     "referenced": true
+    },
+    {
+     "key": "plugins.tagPane.labelTopLevel",
+     "text": "Top level",
+     "referenced": true
+    },
+    {
+     "key": "plugins.tagPane.msgMergedInNotes",
+     "text": "Merged in {{count}} note",
+     "referenced": true
+    },
+    {
+     "key": "plugins.tagPane.msgMergedInNotes_plural",
+     "text": "Merged in {{count}} notes",
+     "referenced": true
+    },
+    {
+     "key": "plugins.tagPane.msgMergeExisting",
+     "text": "{{newTag}} already exists. {{oldTag}} will be merged into it.",
+     "referenced": true
+    },
+    {
+     "key": "plugins.tagPane.msgMergeNested",
+     "text": "These nested tags will also be merged:",
+     "referenced": true
+    },
+    {
+     "key": "plugins.tagPane.msgMergeNestedOnly",
+     "text": "These nested tags already exist and will be merged:",
+     "referenced": true
+    },
+    {
+     "key": "plugins.tagPane.msgNotesNotChanged",
+     "text": "Couldn't change {{count}} note:",
+     "referenced": true
+    },
+    {
+     "key": "plugins.tagPane.msgNotesNotChanged_plural",
+     "text": "Couldn't change {{count}} notes:",
+     "referenced": true
+    },
+    {
+     "key": "plugins.tagPane.msgNotesWillChange",
+     "text": "{{count}} note will change.",
+     "referenced": true
+    },
+    {
+     "key": "plugins.tagPane.msgNotesWillChange_plural",
+     "text": "{{count}} notes will change.",
+     "referenced": true
+    }
+   ]
+  },
+  {
+   "category": "i18n-cluster",
+   "change": "added",
+   "value": "setting.policy",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "setting.policy.labelBlocked = \"Blocked\""
+    }
+   ],
+   "title": "New UI string group setting.policy (10 strings)",
+   "score": 65,
+   "why": [
+    "10 new UI strings under one prefix"
+   ],
+   "officialStatus": "absent",
+   "official": "not found in the notes for 1.15.1→1.16.2 (searched for: \"policy\", \"Plugin “” is managed by your organization's policy\", \"Not permitted by your organization's policy\", \"Required by your organization's policy\")",
+   "strings": [
+    {
+     "key": "setting.policy.labelBlocked",
+     "text": "Blocked",
+     "referenced": true
+    },
+    {
+     "key": "setting.policy.labelRequired",
+     "text": "Required",
+     "referenced": true
+    },
+    {
+     "key": "setting.policy.msgManagedPluginProblem",
+     "text": "There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.",
+     "referenced": true
+    },
+    {
+     "key": "setting.policy.msgManagedPluginUnavailable",
+     "text": "Plugin “{{name}}” can't be enabled until your organization's copy is available. See \"Show debug info\" for details.",
+     "referenced": true
+    },
+    {
+     "key": "setting.policy.msgPluginManagedByPolicy",
+     "text": "Plugin “{{name}}” is managed by your organization's policy.",
+     "referenced": true
+    },
+    {
+     "key": "setting.policy.msgPluginNeedsNewerApp",
+     "text": "Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.",
+     "referenced": true
+    },
+    {
+     "key": "setting.policy.msgPluginNotPermitted",
+     "text": "Plugin “{{name}}” is not permitted by your organization's policy.",
+     "referenced": true
+    },
+    {
+     "key": "setting.policy.tooltipNotPermittedByPolicy",
+     "text": "Not permitted by your organization's policy.",
+     "referenced": true
+    },
+    {
+     "key": "setting.policy.tooltipRequiredByPolicy",
+     "text": "Required by your organization's policy.",
+     "referenced": true
+    },
+    {
+     "key": "setting.policy.tooltipTurnedOffByPolicy",
+     "text": "Turned off by your organization's policy.",
+     "referenced": true
+    }
+   ]
+  },
+  {
+   "category": "i18n-cluster",
+   "change": "added",
+   "value": "interface.startScreen",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.startScreen.msgVaultFolderExists = \"A folder with this name already exists in this location.\""
+    }
+   ],
+   "title": "New UI string group interface.startScreen (7 strings)",
+   "score": 63,
+   "why": [
+    "7 new UI strings under one prefix",
+    "keywords: location"
+   ],
+   "officialStatus": "absent",
+   "official": "not found in the notes for 1.15.1→1.16.2 (searched for: \"startScreen\", \"start Screen\", \"A folder with this name already exists in this location\", \"Create vault\")",
+   "strings": [
+    {
+     "key": "interface.startScreen.msgVaultFolderExists",
+     "text": "A folder with this name already exists in this location.",
+     "referenced": true
+    },
+    {
+     "key": "interface.startScreen.buttonCreateVaultConfirm",
+     "text": "Create vault",
+     "referenced": true
+    },
+    {
+     "key": "interface.startScreen.labelNewVaultSettingsCopyHint",
+     "text": "Copies settings, plugins, themes, snippets and hotkeys. Open tabs and bookmarks stay behind.",
+     "referenced": true
+    },
+    {
+     "key": "interface.startScreen.labelNewVaultSettingsEmptyHint",
+     "text": "Starts with default settings, with no plugins or themes.",
+     "referenced": true
+    },
+    {
+     "key": "interface.startScreen.msgSettingsCopyFailed",
+     "text": "Some settings could not be copied from the other vault. This vault opened with the settings that could be copied.",
+     "referenced": true
+    },
+    {
+     "key": "interface.startScreen.optionNewVaultSettingsCopy",
+     "text": "Settings from a vault",
+     "referenced": true
+    },
+    {
+     "key": "interface.startScreen.optionNewVaultSettingsEmpty",
+     "text": "Default settings",
+     "referenced": true
+    }
+   ]
+  },
+  {
+   "category": "ipc",
+   "change": "added",
+   "value": "authorize-unc-host",
+   "evidence": [
+    {
+     "file": "main.js",
+     "line": 6346,
+     "snippet": "}), r.ipcMain.on(\"authorize-unc-host\", async (i, s, p) => {"
+    },
+    {
+     "file": "app.js",
+     "line": 56337,
+     "snippet": "return electron.ipcRenderer.sendSync(\"authorize-unc-host\", o, t)"
+    }
+   ],
+   "title": "New IPC channel authorize-unc-host (renderer, sendSync)",
+   "score": 60,
+   "why": [
+    "keywords: authorize"
+   ],
+   "officialStatus": "absent",
+   "official": "not found in the notes for 1.15.1→1.16.2 (searched for: \"authorize unc host\")"
+  },
+  {
+   "category": "i18n-cluster",
+   "change": "added",
+   "value": "interface.startScreen.mobile",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.startScreen.mobile.buttonDiscardAction = \"Discard action\""
+    }
+   ],
+   "title": "New UI string group interface.startScreen.mobile (4 strings)",
+   "score": 56,
+   "why": [
+    "4 new UI strings under one prefix",
+    "4 not referenced by code yet"
+   ],
+   "officialStatus": "absent",
+   "official": "not found in the notes for 1.15.1→1.16.2 (searched for: \"Discard action\", \"Pending action\", \"Pending action for\")",
+   "strings": [
+    {
+     "key": "interface.startScreen.mobile.buttonDiscardAction",
+     "text": "Discard action",
+     "referenced": false
+    },
+    {
+     "key": "interface.startScreen.mobile.labelPendingAction",
+     "text": "Pending action",
+     "referenced": false
+    },
+    {
+     "key": "interface.startScreen.mobile.labelPendingActionForVault",
+     "text": "Pending action for {{vault}}",
+     "referenced": false
+    },
+    {
+     "key": "interface.startScreen.mobile.msgLinkVaultNotFound",
+     "text": "This link is for a vault named “{{vault}}”, which isn't on this device.",
+     "referenced": false
+    }
+   ]
+  },
+  {
+   "category": "i18n-cluster",
+   "change": "added",
+   "value": "interface.datePicker",
+   "evidence": [
+    {
+     "file": "i18n.js",
+     "snippet": "interface.datePicker.buttonClear = \"Clear\""
+    }
+   ],
+   "title": "New UI string group interface.datePicker (7 strings)",
+   "score": 53,
+   "why": [
+    "7 new UI strings under one prefix"
+   ],
+   "officialStatus": "mentioned",
+   "official": "mentioned (matched \"datePicker\" in the 1.16.2 (public) notes)",
+   "strings": [
+    {
+     "key": "interface.datePicker.buttonClear",
+     "text": "Clear",
+     "referenced": true
+    },
+    {
+     "key": "interface.datePicker.buttonNextMonth",
+     "text": "Next month",
+     "referenced": true
+    },
+    {
+     "key": "interface.datePicker.buttonNow",
+     "text": "Now",
+     "referenced": true
+    },
+    {
+     "key": "interface.datePicker.buttonPreviousMonth",
+     "text": "Previous month",
+     "referenced": true
+    },
+    {
+     "key": "interface.datePicker.buttonToday",
+     "text": "Today",
+     "referenced": true
+    },
+    {
+     "key": "interface.datePicker.labelCalendar",
+     "text": "Choose date",
+     "referenced": true
+    },
+    {
+     "key": "interface.datePicker.labelTime",
+     "text": "Choose time",
+     "referenced": true
+    }
+   ]
+  }
+ ],
+ "reportFile": "obsidian-1.15.1-to-1.16.2.md",
+ "notes": [
+  {
+   "version": "1.16.2",
+   "url": "https://obsidian.md/changelog/2026-12-22-desktop-v1.16.2/"
+  },
+  {
+   "version": "1.16.2",
+   "url": "https://obsidian.md/changelog/2026-12-21-desktop-v1.16.2/"
+  },
+  {
+   "version": "1.16.1",
+   "url": "https://obsidian.md/changelog/2026-12-09-desktop-v1.16.1/"
+  },
+  {
+   "version": "1.16.0",
+   "url": "https://obsidian.md/changelog/2026-12-02-desktop-v1.16.0/"
+  },
+  {
+   "version": "1.15.1",
+   "url": "https://obsidian.md/changelog/2026-11-12-desktop-v1.15.1/"
+  },
+  {
+   "version": "1.15.1",
+   "url": "https://obsidian.md/changelog/2026-11-03-desktop-v1.15.1/"
+  },
+  {
+   "version": "1.15.0",
+   "url": "https://obsidian.md/changelog/2026-11-02-desktop-v1.15.0/"
+  },
+  {
+   "version": "1.15.0",
+   "url": "https://obsidian.md/changelog/2026-10-22-desktop-v1.15.0/"
+  },
+  {
+   "version": "1.14.5",
+   "url": "https://obsidian.md/changelog/2026-10-22-desktop-v1.14.5/"
+  },
+  {
+   "version": "1.14.4",
+   "url": "https://obsidian.md/changelog/2026-10-05-desktop-v1.14.4/"
+  }
+ ]
+}

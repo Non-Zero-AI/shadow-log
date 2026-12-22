@@ -3,6 +3,22 @@
 <title>Shadow Log</title><link>https://github.com/Non-Zero-AI/shadow-log/blob/main/reports</link>
 <description>What app updates really changed: hidden features, flags, endpoints, telemetry. With evidence.</description>
 <item>
+<title>Obsidian 1.15.1 → 1.16.2: New UI string group setting.about (12 strings); New UI string group setting.mobileToolbar (48 strings); New UI string group interface (12 strings)</title>
+<link>https://github.com/Non-Zero-AI/shadow-log/blob/main/reports/obsidian-1.15.1-to-1.16.2.md</link>
+<guid isPermaLink="false">obsidian-1.15.1-1.16.2</guid>
+<pubDate>Tue, 22 Dec 2026 23:00:18 GMT</pubDate>
+<description>• New UI string group setting.about (12 strings)
+• New UI string group setting.mobileToolbar (48 strings)
+• New UI string group interface (12 strings)
+• New UI string group plugins.noteComposer (14 strings)
+• New UI string group plugins.tagPane (26 strings)
+• New UI string group setting.policy (10 strings)
+• New UI string group interface.startScreen (7 strings)
+• New IPC channel authorize-unc-host (renderer, sendSync)
+• New UI string group interface.startScreen.mobile (4 strings)
+• New UI string group interface.datePicker (7 strings)</description>
+</item>
+<item>
 <title>Obsidian 1.15.0 → 1.15.1: New UI string group interface.startScreen.mobile (13 strings); New IPC channel popup-token (renderer, sendSync); New UI string group main (6 strings)</title>
 <link>https://github.com/Non-Zero-AI/shadow-log/blob/main/reports/obsidian-1.15.0-to-1.15.1.md</link>
 <guid isPermaLink="false">obsidian-1.15.0-1.15.1</guid>
